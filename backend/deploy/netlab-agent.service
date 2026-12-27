@@ -1,0 +1,20 @@
+[Unit]
+Description=Netlab agent - dung mang Mininet khi khoi dong va giu mang chay cho website quan tri
+After=network-online.target openvswitch-switch.service docker.service
+Wants=network-online.target
+Requires=openvswitch-switch.service
+RequiresMountsFor=/mnt/hgfs
+
+[Service]
+Type=simple
+WorkingDirectory=/mnt/hgfs/backend
+RuntimeDirectory=netlab
+ExecStartPre=-/usr/bin/mn -c
+ExecStart=/usr/bin/python3 /mnt/hgfs/backend/runner.py --serve --owner khoa --network enterprise6:enterprise6
+ExecStopPost=-/usr/bin/mn -c
+Restart=on-failure
+RestartSec=3
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

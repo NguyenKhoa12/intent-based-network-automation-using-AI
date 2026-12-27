@@ -1,0 +1,117 @@
+{"nguon": "co-san", "text": "Tạo VLAN 10 tên KeToan cho h1, h2", "type": "vlan", "params": {"vlan_id": 10, "name": "KeToan", "hosts": ["h1", "h2"]}}
+{"nguon": "co-san", "text": "Lập VLAN 30 cho các máy h4 h5 và h6", "type": "vlan", "params": {"vlan_id": 30, "name": "", "hosts": ["h4", "h5", "h6"]}}
+{"nguon": "co-san", "text": "vlan 20 ten NhanSu gom h3, h7", "type": "vlan", "params": {"vlan_id": 20, "name": "NhanSu", "hosts": ["h3", "h7"]}}
+{"nguon": "co-san", "text": "Cho h8 và h9 vào VLAN 40 tên KinhDoanh", "type": "vlan", "params": {"vlan_id": 40, "name": "KinhDoanh", "hosts": ["h8", "h9"]}}
+{"nguon": "co-san", "text": "Create VLAN 50 named Sales for h1 and h4", "type": "vlan", "params": {"vlan_id": 50, "name": "Sales", "hosts": ["h1", "h4"]}}
+{"nguon": "co-san", "text": "Nhóm h2, h5 vào chung VLAN 60 đặt tên DuAn", "type": "vlan", "params": {"vlan_id": 60, "name": "DuAn", "hosts": ["h2", "h5"]}}
+{"nguon": "co-san", "text": "Gán h10 vào VLAN 70", "type": "vlan", "params": {"vlan_id": 70, "name": "", "hosts": ["h10"]}}
+{"nguon": "co-san", "text": "VLAN 15 phòng Marketing gồm h11, h12", "type": "vlan", "params": {"vlan_id": 15, "name": "Marketing", "hosts": ["h11", "h12"]}}
+{"nguon": "co-san", "text": "Thiết lập VLAN100 cho h3", "type": "vlan", "params": {"vlan_id": 100, "name": "", "hosts": ["h3"]}}
+{"nguon": "co-san", "text": "Tạo vlan 25 tên IT cho h13, h14, h15", "type": "vlan", "params": {"vlan_id": 25, "name": "IT", "hosts": ["h13", "h14", "h15"]}}
+{"nguon": "co-san", "text": "Chặn h1 truy cập h3", "type": "block", "params": {"src": "h1", "dst": "h3"}}
+{"nguon": "co-san", "text": "Không cho h2 kết nối tới h5", "type": "block", "params": {"src": "h2", "dst": "h5"}}
+{"nguon": "co-san", "text": "h4 không được phép truy cập h6", "type": "block", "params": {"src": "h4", "dst": "h6"}}
+{"nguon": "co-san", "text": "Block traffic from h7 to h8", "type": "block", "params": {"src": "h7", "dst": "h8"}}
+{"nguon": "co-san", "text": "Cấm h3 liên lạc với h9", "type": "block", "params": {"src": "h3", "dst": "h9"}}
+{"nguon": "co-san", "text": "Ngăn h10 gửi gói tin đến h2", "type": "block", "params": {"src": "h10", "dst": "h2"}}
+{"nguon": "co-san", "text": "Cách ly h5 khỏi h1", "type": "block", "params": {"src": "h5", "dst": "h1"}}
+{"nguon": "co-san", "text": "Deny h6 to h11", "type": "block", "params": {"src": "h6", "dst": "h11"}}
+{"nguon": "co-san", "text": "chan h12 ket noi h4", "type": "block", "params": {"src": "h12", "dst": "h4"}}
+{"nguon": "co-san", "text": "Hãy chặn kết nối giữa h2 và h7", "type": "block", "params": {"src": "h2", "dst": "h7"}}
+{"nguon": "co-san", "text": "Tạo LAN KeToan 192.168.10.0/24 cho h1, h2", "type": "lan", "params": {"name": "KeToan", "subnet": "192.168.10.0/24", "vlan_id": null, "hosts": ["h1", "h2"], "new_hosts": 0, "new_switch": false, "switch": null}}
+{"nguon": "co-san", "text": "Tạo LAN KyThuat 192.168.20.0/24 gồm 3 host mới, switch mới nối vào core1", "type": "lan", "params": {"name": "KyThuat", "subnet": "192.168.20.0/24", "vlan_id": null, "hosts": [], "new_hosts": 3, "new_switch": true, "switch": "core1"}}
+{"nguon": "co-san", "text": "Tạo mạng LAN NhanSu dải 10.0.30.0/24 VLAN 30 cho h3 h4", "type": "lan", "params": {"name": "NhanSu", "subnet": "10.0.30.0/24", "vlan_id": 30, "hosts": ["h3", "h4"], "new_hosts": 0, "new_switch": false, "switch": null}}
+{"nguon": "co-san", "text": "Lập LAN tên KinhDoanh với dải IP 172.16.5.0/24 gồm h5, h6 và 2 máy mới", "type": "lan", "params": {"name": "KinhDoanh", "subnet": "172.16.5.0/24", "vlan_id": null, "hosts": ["h5", "h6"], "new_hosts": 2, "new_switch": false, "switch": null}}
+{"nguon": "co-san", "text": "Tạo LAN Kho 192.168.50.0/24 gồm hai host mới nối vào acc2", "type": "lan", "params": {"name": "Kho", "subnet": "192.168.50.0/24", "vlan_id": null, "hosts": [], "new_hosts": 2, "new_switch": false, "switch": "acc2"}}
+{"nguon": "co-san", "text": "Create LAN Lab 10.10.0.0/16 for h7 and h8", "type": "lan", "params": {"name": "Lab", "subnet": "10.10.0.0/16", "vlan_id": null, "hosts": ["h7", "h8"], "new_hosts": 0, "new_switch": false, "switch": null}}
+{"nguon": "co-san", "text": "Tạo LAN DuAn 192.168.60.0/24 cho h9, thêm 4 host mới và switch mới nối vào dist1", "type": "lan", "params": {"name": "DuAn", "subnet": "192.168.60.0/24", "vlan_id": null, "hosts": ["h9"], "new_hosts": 4, "new_switch": true, "switch": "dist1"}}
+{"nguon": "co-san", "text": "Tạo LAN BanGiamDoc 192.168.70.0/24 VLAN 70 cho h10", "type": "lan", "params": {"name": "BanGiamDoc", "subnet": "192.168.70.0/24", "vlan_id": 70, "hosts": ["h10"], "new_hosts": 0, "new_switch": false, "switch": null}}
+{"nguon": "co-san", "text": "Tạo mạng riêng cho phòng PhapChe 192.168.80.0/24 gồm h11 h12", "type": "lan", "params": {"name": "PhapChe", "subnet": "192.168.80.0/24", "vlan_id": null, "hosts": ["h11", "h12"], "new_hosts": 0, "new_switch": false, "switch": null}}
+{"nguon": "co-san", "text": "Tạo LAN CSKH 192.168.90.0/24 gồm 5 host mới, nối vào core 2", "type": "lan", "params": {"name": "CSKH", "subnet": "192.168.90.0/24", "vlan_id": null, "hosts": [], "new_hosts": 5, "new_switch": false, "switch": "core2"}}
+{"nguon": "co-san", "text": "Thêm 2 host mới vào LAN KyThuat", "type": "lan_add", "params": {"name": "KyThuat", "hosts": [], "new_hosts": 2, "switch": null}}
+{"nguon": "co-san", "text": "Đưa h3 vào LAN KeToan", "type": "lan_add", "params": {"name": "KeToan", "hosts": ["h3"], "new_hosts": 0, "switch": null}}
+{"nguon": "co-san", "text": "Bổ sung h5, h6 vào LAN NhanSu", "type": "lan_add", "params": {"name": "NhanSu", "hosts": ["h5", "h6"], "new_hosts": 0, "switch": null}}
+{"nguon": "co-san", "text": "Thêm ba máy mới vào LAN Kho", "type": "lan_add", "params": {"name": "Kho", "hosts": [], "new_hosts": 3, "switch": null}}
+{"nguon": "co-san", "text": "Add h7 to LAN Lab", "type": "lan_add", "params": {"name": "Lab", "hosts": ["h7"], "new_hosts": 0, "switch": null}}
+{"nguon": "co-san", "text": "Chuyển h8 sang LAN KinhDoanh", "type": "lan_add", "params": {"name": "KinhDoanh", "hosts": ["h8"], "new_hosts": 0, "switch": null}}
+{"nguon": "co-san", "text": "Mở rộng LAN DuAn thêm 1 host mới nối vào acc1", "type": "lan_add", "params": {"name": "DuAn", "hosts": [], "new_hosts": 1, "switch": "acc1"}}
+{"nguon": "co-san", "text": "Cho h9 tham gia LAN Marketing", "type": "lan_add", "params": {"name": "Marketing", "hosts": ["h9"], "new_hosts": 0, "switch": null}}
+{"nguon": "co-san", "text": "Xóa LAN KeToan", "type": "lan_delete", "params": {"name": "KeToan"}}
+{"nguon": "co-san", "text": "Gỡ bỏ LAN KyThuat", "type": "lan_delete", "params": {"name": "KyThuat"}}
+{"nguon": "co-san", "text": "Delete LAN Lab", "type": "lan_delete", "params": {"name": "Lab"}}
+{"nguon": "co-san", "text": "Hủy LAN tên NhanSu", "type": "lan_delete", "params": {"name": "NhanSu"}}
+{"nguon": "co-san", "text": "Bỏ LAN Kho đi", "type": "lan_delete", "params": {"name": "Kho"}}
+{"nguon": "co-san", "text": "Xoá mạng LAN DuAn", "type": "lan_delete", "params": {"name": "DuAn"}}
+{"nguon": "co-san", "text": "Thoại tại CN1 đi MPLS, dự phòng LTE, trễ 100 ms", "type": "sdwan", "params": {"app": "voip", "site": "CN1", "preferred": "mpls", "fallback": "lte", "sla": {"latency": 100, "jitter": null, "loss": null}}}
+{"nguon": "co-san", "text": "Web tại mọi chi nhánh đi Internet, dự phòng LTE", "type": "sdwan", "params": {"app": "web", "site": null, "preferred": "internet", "fallback": "lte", "sla": {"latency": null, "jitter": null, "loss": null}}}
+{"nguon": "co-san", "text": "Họp video ở chi nhánh 2 ưu tiên MPLS, dự phòng Internet, jitter dưới 20 ms", "type": "sdwan", "params": {"app": "video", "site": "CN2", "preferred": "mpls", "fallback": "internet", "sla": {"latency": null, "jitter": 20, "loss": null}}}
+{"nguon": "co-san", "text": "ERP tại CN2 đi MPLS", "type": "sdwan", "params": {"app": "erp", "site": "CN2", "preferred": "mpls", "fallback": null, "sla": {"latency": null, "jitter": null, "loss": null}}}
+{"nguon": "co-san", "text": "Sao lưu dữ liệu tại CN1 đi Internet, dự phòng 4G, mất gói không quá 5%", "type": "sdwan", "params": {"app": "backup", "site": "CN1", "preferred": "internet", "fallback": "lte", "sla": {"latency": null, "jitter": null, "loss": 5}}}
+{"nguon": "co-san", "text": "Mọi lưu lượng tại CN2 đi MPLS, dự phòng LTE", "type": "sdwan", "params": {"app": "all", "site": "CN2", "preferred": "mpls", "fallback": "lte", "sla": {"latency": null, "jitter": null, "loss": null}}}
+{"nguon": "co-san", "text": "Cho lưu lượng thoại của CN1 chạy qua MPLS, nếu MPLS hỏng thì chuyển sang LTE", "type": "sdwan", "params": {"app": "voip", "site": "CN1", "preferred": "mpls", "fallback": "lte", "sla": {"latency": null, "jitter": null, "loss": null}}}
+{"nguon": "co-san", "text": "VoIP at branch 1 via MPLS, fallback Internet, latency 80 ms", "type": "sdwan", "params": {"app": "voip", "site": "CN1", "preferred": "mpls", "fallback": "internet", "sla": {"latency": 80, "jitter": null, "loss": null}}}
+{"nguon": "co-san", "text": "Gọi điện tại CN1 đi MPLS dự phòng Internet trễ 60ms jitter 10ms mất gói 1%", "type": "sdwan", "params": {"app": "voip", "site": "CN1", "preferred": "mpls", "fallback": "internet", "sla": {"latency": 60, "jitter": 10, "loss": 1}}}
+{"nguon": "co-san", "text": "Zoom ở CN2 dùng đường LTE, dự phòng MPLS", "type": "sdwan", "params": {"app": "video", "site": "CN2", "preferred": "lte", "fallback": "mpls", "sla": {"latency": null, "jitter": null, "loss": null}}}
+{"nguon": "co-san", "text": "Lướt web tại CN1 đi băng rộng, dự phòng di động", "type": "sdwan", "params": {"app": "web", "site": "CN1", "preferred": "internet", "fallback": "lte", "sla": {"latency": null, "jitter": null, "loss": null}}}
+{"nguon": "co-san", "text": "Toàn bộ lưu lượng của chi nhánh 1 đi Internet, khi mất Internet thì dùng MPLS", "type": "sdwan", "params": {"app": "all", "site": "CN1", "preferred": "internet", "fallback": "mpls", "sla": {"latency": null, "jitter": null, "loss": null}}}
+{"nguon": "co-san", "text": "Thoại (VoIP) tại CN1 đi MPLS, dự phòng LTE/4G, trễ 100 ms, jitter 20 ms, mất gói 2%", "type": "sdwan", "params": {"app": "voip", "site": "CN1", "preferred": "mpls", "fallback": "lte", "sla": {"latency": 100, "jitter": 20, "loss": 2}}}
+{"nguon": "co-san", "text": "ERP / nghiệp vụ tại mọi chi nhánh đi MPLS, trễ 200 ms, jitter 50 ms, mất gói 3%", "type": "sdwan", "params": {"app": "erp", "site": null, "preferred": "mpls", "fallback": null, "sla": {"latency": 200, "jitter": 50, "loss": 3}}}
+{"nguon": "co-san", "text": "Backup tại CN2 đi LTE, độ trễ tối đa 500 ms", "type": "sdwan", "params": {"app": "backup", "site": "CN2", "preferred": "lte", "fallback": null, "sla": {"latency": 500, "jitter": null, "loss": null}}}
+{"nguon": "co-san", "text": "Giới hạn băng thông h1 còn 10 Mbps", "type": "qos", "params": {"hosts": ["h1"], "rate": 10}}
+{"nguon": "co-san", "text": "Cho phép h1 truy cập h3", "type": null, "params": null}
+{"nguon": "co-san", "text": "Ưu tiên lưu lượng của h2", "type": "qos", "params": {"hosts": ["h2"], "rate": null, "min": null, "priority": "high"}}
+{"nguon": "co-san", "text": "Cách ly VLAN 10 và VLAN 20", "type": null, "params": null}
+{"nguon": "co-san", "text": "Xin chào", "type": null, "params": null}
+{"nguon": "co-san", "text": "Khởi động lại switch core1", "type": null, "params": null}
+{"nguon": "co-san", "text": "Định tuyến giữa VLAN 10 và VLAN 20", "type": "route", "params": {"lans": [], "vlans": [10, 20]}}
+{"nguon": "co-san", "text": "Hiển thị trạng thái mạng", "type": null, "params": null}
+{"nguon": "co-san", "text": "Tăng tốc độ cho h5", "type": null, "params": null}
+{"nguon": "cach-noi-moi", "text": "Mình cần một VLAN mới số 35 để gom h2 với h6 lại, đặt là Kho", "type": "vlan", "params": {"vlan_id": 35, "name": "Kho", "hosts": ["h2", "h6"]}}
+{"nguon": "cach-noi-moi", "text": "h3, h4 dùng chung VLAN 80 nhé", "type": "vlan", "params": {"vlan_id": 80, "name": "", "hosts": ["h3", "h4"]}}
+{"nguon": "cach-noi-moi", "text": "Phân h7 h8 h9 về VLAN 90", "type": "vlan", "params": {"vlan_id": 90, "name": "", "hosts": ["h7", "h8", "h9"]}}
+{"nguon": "cach-noi-moi", "text": "VLAN 45 dành cho phòng Lab gồm h1 h2", "type": "vlan", "params": {"vlan_id": 45, "name": "Lab", "hosts": ["h1", "h2"]}}
+{"nguon": "cach-noi-moi", "text": "Tôi muốn h5 nằm ở VLAN 12", "type": "vlan", "params": {"vlan_id": 12, "name": "", "hosts": ["h5"]}}
+{"nguon": "cach-noi-moi", "text": "Đừng để h2 truy cập được h9", "type": "block", "params": {"src": "h2", "dst": "h9"}}
+{"nguon": "cach-noi-moi", "text": "h1 bị cấm kết nối sang h4", "type": "block", "params": {"src": "h1", "dst": "h4"}}
+{"nguon": "cach-noi-moi", "text": "Chặn mọi lưu lượng đi từ h6 sang h3", "type": "block", "params": {"src": "h6", "dst": "h3"}}
+{"nguon": "cach-noi-moi", "text": "Không cho phép máy h11 nói chuyện với máy h12", "type": "block", "params": {"src": "h11", "dst": "h12"}}
+{"nguon": "cach-noi-moi", "text": "Ngăn không cho h5 ping h7", "type": "block", "params": {"src": "h5", "dst": "h7"}}
+{"nguon": "cach-noi-moi", "text": "Lập một LAN mới tên VanPhong, dải 192.168.40.0/24, gồm h1 h2 h3", "type": "lan", "params": {"name": "VanPhong", "subnet": "192.168.40.0/24", "vlan_id": null, "hosts": ["h1", "h2", "h3"], "new_hosts": 0, "new_switch": false, "switch": null}}
+{"nguon": "cach-noi-moi", "text": "Mình cần LAN KhachHang 10.20.0.0/24 có 6 máy mới gắn vào switch acc1", "type": "lan", "params": {"name": "KhachHang", "subnet": "10.20.0.0/24", "vlan_id": null, "hosts": [], "new_hosts": 6, "new_switch": false, "switch": "acc1"}}
+{"nguon": "cach-noi-moi", "text": "Tạo LAN Lab2 192.168.99.0/24 với VLAN 99, đưa h4 vào", "type": "lan", "params": {"name": "Lab2", "subnet": "192.168.99.0/24", "vlan_id": 99, "hosts": ["h4"], "new_hosts": 0, "new_switch": false, "switch": null}}
+{"nguon": "cach-noi-moi", "text": "Tạo phân đoạn LAN ThietKe 172.20.1.0/24 cho h13 và thêm 2 máy mới, dùng switch mới nối lên core1", "type": "lan", "params": {"name": "ThietKe", "subnet": "172.20.1.0/24", "vlan_id": null, "hosts": ["h13"], "new_hosts": 2, "new_switch": true, "switch": "core1"}}
+{"nguon": "cach-noi-moi", "text": "Gắn thêm 3 host mới cho LAN NhanSu", "type": "lan_add", "params": {"name": "NhanSu", "hosts": [], "new_hosts": 3, "switch": null}}
+{"nguon": "cach-noi-moi", "text": "LAN KyThuat cần thêm h11", "type": "lan_add", "params": {"name": "KyThuat", "hosts": ["h11"], "new_hosts": 0, "switch": null}}
+{"nguon": "cach-noi-moi", "text": "Nhập h2 vào LAN DuAn", "type": "lan_add", "params": {"name": "DuAn", "hosts": ["h2"], "new_hosts": 0, "switch": null}}
+{"nguon": "cach-noi-moi", "text": "Bổ sung 2 thiết bị mới vào LAN Lab, nối với acc3", "type": "lan_add", "params": {"name": "Lab", "hosts": [], "new_hosts": 2, "switch": "acc3"}}
+{"nguon": "cach-noi-moi", "text": "Tôi không cần LAN Guest nữa, xóa nó đi", "type": "lan_delete", "params": {"name": "Guest"}}
+{"nguon": "cach-noi-moi", "text": "Gỡ LAN Camera khỏi mạng", "type": "lan_delete", "params": {"name": "Camera"}}
+{"nguon": "cach-noi-moi", "text": "Remove the LAN called Wifi", "type": "lan_delete", "params": {"name": "Wifi"}}
+{"nguon": "cach-noi-moi", "text": "Cuộc gọi VoIP ở CN2 nên đi MPLS, trường hợp MPLS có vấn đề thì đi Internet", "type": "sdwan", "params": {"app": "voip", "site": "CN2", "preferred": "mpls", "fallback": "internet", "sla": {"latency": null, "jitter": null, "loss": null}}}
+{"nguon": "cach-noi-moi", "text": "Với chi nhánh 3, cho video đi qua Internet và lấy LTE làm dự phòng", "type": "sdwan", "params": {"app": "video", "site": "CN3", "preferred": "internet", "fallback": "lte", "sla": {"latency": null, "jitter": null, "loss": null}}}
+{"nguon": "cach-noi-moi", "text": "Dữ liệu sao lưu ở CN1 chạy LTE thôi", "type": "sdwan", "params": {"app": "backup", "site": "CN1", "preferred": "lte", "fallback": null, "sla": {"latency": null, "jitter": null, "loss": null}}}
+{"nguon": "cach-noi-moi", "text": "ERP ở mọi chi nhánh ưu tiên MPLS, yêu cầu trễ dưới 150 ms", "type": "sdwan", "params": {"app": "erp", "site": null, "preferred": "mpls", "fallback": null, "sla": {"latency": 150, "jitter": null, "loss": null}}}
+{"nguon": "cach-noi-moi", "text": "Web của CN2 dùng Internet, độ trễ không vượt quá 300 ms và mất gói dưới 2%", "type": "sdwan", "params": {"app": "web", "site": "CN2", "preferred": "internet", "fallback": null, "sla": {"latency": 300, "jitter": null, "loss": 2}}}
+{"nguon": "cach-noi-moi", "text": "Chọn MPLS cho thoại tại CN1, nếu không đạt SLA thì qua 4G", "type": "sdwan", "params": {"app": "voip", "site": "CN1", "preferred": "mpls", "fallback": "lte", "sla": {"latency": null, "jitter": null, "loss": null}}}
+{"nguon": "cach-noi-moi", "text": "Hạn chế tốc độ tải xuống của h3", "type": null, "params": null}
+{"nguon": "cach-noi-moi", "text": "Mở cổng 80 cho h2", "type": null, "params": null}
+{"nguon": "cach-noi-moi", "text": "Cho h1 và h2 nói chuyện lại với nhau", "type": null, "params": null}
+{"nguon": "cach-noi-moi", "text": "Tạo VPN giữa CN1 và trụ sở", "type": null, "params": null}
+{"nguon": "cach-noi-moi", "text": "Bao nhiêu host đang chạy?", "type": null, "params": null}
+{"nguon": "cach-noi-moi", "text": "Bật QoS cho thoại tại CN1", "type": null, "params": null}
+{"nguon": "co-san", "text": "Giới hạn băng thông h2, h4 ở mức 20 Mbps", "type": "qos", "params": {"hosts": ["h2", "h4"], "rate": 20}}
+{"nguon": "co-san", "text": "Cho LAN KeToan liên lạc với LAN KinhDoanh", "type": "route", "params": {"lans": ["KeToan", "KinhDoanh"], "vlans": []}}
+{"nguon": "cach-noi-moi", "text": "h7 chỉ được xài tối đa 5 Mbps thôi", "type": "qos", "params": {"hosts": ["h7"], "rate": 5}}
+{"nguon": "cach-noi-moi", "text": "Để phòng Kho và phòng IT gọi được nhau, định tuyến giữa LAN Kho và LAN IT", "type": "route", "params": {"lans": ["Kho", "IT"], "vlans": []}}
+{"nguon": "qos-acl-dinh-tuyen", "text": "Máy h7 phải luôn có ít nhất 15 Mbps", "type": "qos", "params": {"hosts": ["h7"], "rate": null, "min": 15, "priority": null}}
+{"nguon": "qos-acl-dinh-tuyen", "text": "Cho h3 và h9 mức ưu tiên thấp", "type": "qos", "params": {"hosts": ["h3", "h9"], "rate": null, "min": null, "priority": "low"}}
+{"nguon": "qos-acl-dinh-tuyen", "text": "h12 được ưu tiên, tối đa 40 Mbps", "type": "qos", "params": {"hosts": ["h12"], "rate": 40, "min": null, "priority": "high"}}
+{"nguon": "qos-acl-dinh-tuyen", "text": "Guarantee 25 Mbps for h4", "type": "qos", "params": {"hosts": ["h4"], "rate": null, "min": 25, "priority": null}}
+{"nguon": "qos-acl-dinh-tuyen", "text": "LAN KeToan không được ssh vào LAN NhanSu", "type": "acl", "params": {"src": "KeToan", "src_vlan": null, "dst": "NhanSu", "dst_vlan": null, "service": "ssh"}}
+{"nguon": "qos-acl-dinh-tuyen", "text": "Chặn LAN Guest truy cập LAN Server", "type": "acl", "params": {"src": "Guest", "src_vlan": null, "dst": "Server", "dst_vlan": null, "service": null}}
+{"nguon": "qos-acl-dinh-tuyen", "text": "Không cho VLAN 30 ping sang VLAN 40", "type": "acl", "params": {"src": null, "src_vlan": 30, "dst": null, "dst_vlan": 40, "service": "ping"}}
+{"nguon": "qos-acl-dinh-tuyen", "text": "Cấm LAN Lab dùng remote desktop tới LAN KeToan", "type": "acl", "params": {"src": "Lab", "src_vlan": null, "dst": "KeToan", "dst_vlan": null, "service": "rdp"}}
+{"nguon": "qos-acl-dinh-tuyen", "text": "Block web from VLAN 50 to VLAN 60", "type": "acl", "params": {"src": null, "src_vlan": 50, "dst": null, "dst_vlan": 60, "service": "web"}}
+{"nguon": "qos-acl-dinh-tuyen", "text": "Cho VLAN 30 và VLAN 40 thông nhau", "type": "route", "params": {"lans": [], "vlans": [30, 40]}}
+{"nguon": "qos-acl-dinh-tuyen", "text": "Inter-VLAN routing cho VLAN 15 với VLAN 25", "type": "route", "params": {"lans": [], "vlans": [15, 25]}}
+{"nguon": "qos-acl-dinh-tuyen", "text": "Tăng băng thông cho h5", "type": null, "params": null}

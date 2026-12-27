@@ -1,0 +1,13 @@
+{
+  "name": "Campus 5 (SDN): 1 nhóm dự án + chặn 1 cặp",
+  "network": "enterprise6:enterprise6",
+  "note": "h27, h28 (Kinh doanh, cùng dải 10.5.60.0/24) tách sang VLAN 250; chặn h29 (IT) tới h30 (điện thoại). Mô hình đề xuất: gõ các câu ở 'intents' trên trang Intent của cùng mạng, rồi so số đo.",
+  "vlans": [
+    {"vlan": 250, "name": "DuAnCN5", "hosts": ["h27", "h28"]}
+  ],
+  "blocks": [["h29", "h30"]],
+  "intents": [
+    "Tạo VLAN 250 tên DuAnCN5 cho h27, h28",
+    "Chặn h29 truy cập h30"
+  ]
+}

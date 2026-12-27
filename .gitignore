@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+*.log
+*.db
+node_modules/
+dist/
+docs/
+backend/baselines/ket_qua_*/

@@ -1,0 +1,18 @@
+[Unit]
+Description=Netlab backend - API cho website (uvicorn)
+After=network-online.target netlab-agent.service
+Wants=network-online.target
+RequiresMountsFor=/mnt/hgfs
+
+[Service]
+Type=simple
+User=khoa
+WorkingDirectory=/mnt/hgfs/backend
+EnvironmentFile=-/home/khoa/.netadmin/backend.env
+ExecStart=/usr/bin/python3 -m uvicorn app.main:app --host 0.0.0.0 --port 8000
+Restart=on-failure
+RestartSec=3
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

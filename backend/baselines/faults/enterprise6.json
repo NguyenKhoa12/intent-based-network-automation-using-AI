@@ -1,0 +1,15 @@
+{
+  "name": "enterprise6_su_co_co_nhan",
+  "network": "enterprise6:enterprise6",
+  "note": "Kịch bản sự cố có nhãn (DT02) cho mạng enterprise6 — chạy mạng ở trang Mạng, áp dụng kịch bản intent mẫu của file topo trước. Bước có \"local\": true cần --local (root trong máy ảo).",
+  "steps": [
+    {"at": 0, "fault": "link_down", "a": "c6core1", "b": "c6acc1", "duration": 90},
+    {"at": 150, "fault": "wan_degrade", "site": "CN3", "wan": "mpls", "levels": [[15, 2, 0], [30, 5, 0.5], [55, 10, 1.5], [90, 20, 3], [140, 35, 5]], "step_s": 30, "duration": 180},
+    {"at": 400, "fault": "wan_down", "site": "CN2", "wan": "mpls", "router": "r2", "switch": "mpls", "duration": 60},
+    {"at": 520, "fault": "iperf_load", "src": "h31", "dst": "h1", "duration": 60},
+    {"at": 640, "fault": "link_down", "a": "c2core1", "b": "c2acc2", "duration": 60},
+    {"at": 760, "fault": "port_tag", "port": "c6acc2-eth3", "tag": 999, "duration": 90, "local": true},
+    {"at": 900, "fault": "host_ip", "host": "h33", "ip": "10.6.0.250/24", "duration": 90, "local": true},
+    {"at": 1040, "fault": "onos_restart", "duration": 150, "local": true}
+  ]
+}
