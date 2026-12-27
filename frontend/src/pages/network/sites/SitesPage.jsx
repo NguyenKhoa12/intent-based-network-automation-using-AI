@@ -5,6 +5,7 @@ import Icon from '../../../components/ui/Icon'
 import Modal from '../../../components/ui/Modal'
 import { toast } from '../../../components/ui/toast'
 import { refreshSites, updateEnterprise, useSites } from '../../../api/sites'
+import { useLive } from '../../../api/useLive'
 import { useCan } from '../../../auth/useCan'
 import SiteOverview from '../../../components/sites/SiteOverview'
 import SiteTable from '../../../components/sites/SiteTable'
@@ -50,6 +51,7 @@ export default function SitesPage() {
   const [params, setParams] = useSearchParams()
   const code = params.get('code')
   const data = useSites()
+  const live = useLive()
   const canSystem = useCan('settings.system')
   const [editingOrg, setEditingOrg] = useState(false)
 
@@ -64,6 +66,7 @@ export default function SitesPage() {
     )
   }
   if (!data) return <div className="page"><div className="card"><EmptyState title="Đang tải..." /></div></div>
+  const running = data.running && live?.running !== false
   const sites = data.sites ?? []
   const t = data.total
   const countries = [...new Set(sites.map((s) => s.country).filter(Boolean))]
@@ -75,7 +78,7 @@ export default function SitesPage() {
           <div>
             <h2>
               {data.org?.name ?? 'Mạng doanh nghiệp'}{' '}
-              {data.running ? <span className="badge badge-success">Mạng đang chạy</span> : <span className="badge">Chưa chạy mạng</span>}
+              {running ? <span className="badge badge-success">Mạng đang chạy</span> : <span className="badge">Chưa chạy mạng</span>}
             </h2>
             <p>
               {sites.length} chi nhánh{countries.length ? ` · ${countries.length} quốc gia` : ''}
@@ -90,7 +93,7 @@ export default function SitesPage() {
           )}
         </div>
         {data.reason && <div className="card-body"><div className="msg msg-warning">{data.reason}</div></div>}
-        <SiteTable sites={sites} running={data.running} onOpen={(c) => setParams({ code: c })} />
+        <SiteTable sites={sites} running={running} onOpen={(c) => setParams({ code: c })} />
         <div className="table-note">
           <p>
             Mỗi chi nhánh là một site SD-WAN (router biên khai báo site trong file topo). Thiết bị tự gán vào chi nhánh theo sơ đồ: các thiết bị nối

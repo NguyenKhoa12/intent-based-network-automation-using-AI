@@ -1,0 +1,21 @@
+{
+ "luc": "2026-12-27 16:33:42",
+ "bo_cau": "7461cb766bc323b3208bc845b6566f269b90ea4059e7527646d5c4882088254a",
+ "chuong_trinh_do": "affce6541ad8fbacdf9b47517c8452127f8ff1ba50c085ec3eeaec616ff82938",
+ "he_thong": "ee4f5e45f08f28491ee56c336673bfd6bcc315cd2ed7f9799387098eed84f2d4",
+ "so_file_he_thong": 187,
+ "sua_doi": [
+  {
+   "luc": "2026-12-27 16:50:14",
+   "da_do": "kịch bản 1, câu 1.01 tới 1.16",
+   "chuong_trinh_do_truoc": "c3b48a53acbf54bdcb5af4421e00feb9a51fc330d3522576ae525964f713d385",
+   "chuong_trinh_do_sau": "affce6541ad8fbacdf9b47517c8452127f8ff1ba50c085ec3eeaec616ff82938",
+   "ly_do": [
+    "Phép so đáp án của câu lập LAN xét cả ô địa chỉ máy (ips) do hệ thống tự cấp nên chấm sai câu 1.05, 1.06, 1.07; ô này thuộc diện hệ thống tự chọn, không xét.",
+    "Bộ điều khiển ONOS trả HTTP 500 khi nhận luật mới (1.14 tới 1.16): coi là lỗi hạ tầng, dừng đo và đo bù phần triển khai khi ONOS chạy lại.",
+    "Thêm lệnh bu: áp dụng đúng cách hiểu của lượt đầu cho câu hiểu đúng mà chưa được áp dụng, không gửi lại câu, giữ thời gian cấu hình đã đo."
+   ],
+   "khong_doi": "bộ câu, đáp án, mã nguồn hệ thống; kết quả gốc giữ ở luot_dau_1634"
+  }
+ ]
+}

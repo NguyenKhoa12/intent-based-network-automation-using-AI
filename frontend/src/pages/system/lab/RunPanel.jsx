@@ -9,21 +9,24 @@ const RESTART = 'sudo systemctl restart netlab-agent'
 const clock = (seconds) => new Date(seconds * 1000).toLocaleString('vi-VN')
 
 // Trạng thái mạng chạy sẵn; chỉ hiện thêm hướng dẫn khi có sự cố
-export default function RunPanel({ net, ctl, refreshCtl, org }) {
+export default function RunPanel({ net, live, ctl, refreshCtl, org }) {
   const agentOn = ctl?.available === true
   const agentRunning = agentOn && !!ctl.running
   const running = !!net?.running
-  const booting = agentOn && !ctl.running ? ctl.booting ?? null : null
+  const booting = agentOn ? ctl.booting ?? null : null
+  const up = running && !booting && (live == null || live.running)
   const failed = booting?.phase === 'error'
   const oldAgent = agentOn && !(ctl.features ?? []).includes('always_on')
-  const here = running && agentRunning && ctl.network_id === net?.key
+  const here = up && agentRunning && ctl.network_id === net?.key
   const fallback = here && ctl.fallback ? ctl.fallback : null
 
+  const settled = agentRunning && up
+
   useEffect(() => {
-    if (agentRunning) return undefined
+    if (settled) return undefined
     const t = setInterval(refreshCtl, 5000)
     return () => clearInterval(t)
-  }, [agentRunning, refreshCtl])
+  }, [settled, refreshCtl])
 
   useEffect(() => {
     if (agentRunning && !running) {
@@ -35,10 +38,9 @@ export default function RunPanel({ net, ctl, refreshCtl, org }) {
   const trouble = (ctl && !agentOn) || oldAgent || booting || fallback
 
   if (!net) return null
-  let badge = <span className="badge">Chưa chạy</span>
-  if (running) badge = <span className="badge badge-success">Đang chạy</span>
+  let badge = <span className="badge">Chưa chạy mạng</span>
+  if (up) badge = <span className="badge badge-success">Đang chạy</span>
   else if (failed) badge = <span className="badge badge-danger">Dựng mạng lỗi</span>
-  else if (booting) badge = <span className="badge badge-warning">Đang khởi động · {PHASE[booting.phase] ?? booting.phase}</span>
 
   return (
     <>

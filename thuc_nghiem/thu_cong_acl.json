@@ -1,0 +1,82 @@
+[
+ {
+  "ma": "1.11",
+  "tu": "h31",
+  "toi": "h34",
+  "ip": "10.6.50.14",
+  "chan": {
+   "cong": 22,
+   "ma": 200,
+   "tra_loi": {
+    "error": "TimeoutError: timed out"
+   }
+  },
+  "khac": {
+   "cong": 80,
+   "ma": 200,
+   "tra_loi": {
+    "error": "ConnectionRefusedError: [Errno 111] Connection refused"
+   }
+  }
+ },
+ {
+  "ma": "1.12",
+  "tu": "h16",
+  "toi": "h13",
+  "ip": "10.3.160.11",
+  "chan": {
+   "cong": 80,
+   "ma": 200,
+   "tra_loi": {
+    "error": "TimeoutError: timed out"
+   }
+  },
+  "khac": {
+   "cong": 22,
+   "ma": 200,
+   "tra_loi": {
+    "error": "ConnectionRefusedError: [Errno 111] Connection refused"
+   }
+  }
+ },
+ {
+  "ma": "1.12",
+  "tu": "h16",
+  "toi": "h13",
+  "ip": "10.3.160.11",
+  "chan": {
+   "cong": 443,
+   "ma": 200,
+   "tra_loi": {
+    "error": "TimeoutError: timed out"
+   }
+  },
+  "khac": {
+   "cong": 22,
+   "ma": 200,
+   "tra_loi": {
+    "error": "ConnectionRefusedError: [Errno 111] Connection refused"
+   }
+  }
+ },
+ {
+  "ma": "1.13",
+  "tu": "h1",
+  "toi": "h5",
+  "ip": "10.1.130.11",
+  "chan": {
+   "cong": 23,
+   "ma": 200,
+   "tra_loi": {
+    "error": "TimeoutError: timed out"
+   }
+  },
+  "khac": {
+   "cong": 22,
+   "ma": 200,
+   "tra_loi": {
+    "error": "ConnectionRefusedError: [Errno 111] Connection refused"
+   }
+  }
+ }
+]

@@ -1,0 +1,1777 @@
+[
+ {
+  "kb": 1,
+  "loai": "ro",
+  "nhom": "VLAN",
+  "cau": "Tạo VLAN 215 tên BanLe cho hai máy h31 và h32 ở trụ sở",
+  "dap_an": {
+   "type": "vlan",
+   "params": {
+    "vlan_id": 215,
+    "name": "BanLe",
+    "hosts": [
+     "h31",
+     "h32"
+    ]
+   }
+  },
+  "ma": "1.01"
+ },
+ {
+  "kb": 1,
+  "loai": "ro",
+  "nhom": "VLAN",
+  "cau": "Đưa h34 với h35 sang VLAN 225, đặt tên là QuyetToan",
+  "dap_an": {
+   "type": "vlan",
+   "params": {
+    "vlan_id": 225,
+    "name": "QuyetToan",
+    "hosts": [
+     "h34",
+     "h35"
+    ]
+   }
+  },
+  "ma": "1.02"
+ },
+ {
+  "kb": 1,
+  "loai": "ro",
+  "nhom": "VLAN",
+  "cau": "Lập VLAN 345 tên LuuTru gồm h25 và h26 bên Hòa Lạc",
+  "dap_an": {
+   "type": "vlan",
+   "params": {
+    "vlan_id": 345,
+    "name": "LuuTru",
+    "hosts": [
+     "h25",
+     "h26"
+    ]
+   }
+  },
+  "ma": "1.03"
+ },
+ {
+  "kb": 1,
+  "loai": "ro",
+  "nhom": "VLAN",
+  "cau": "Chi nhánh Quy Nhơn cần VLAN 455 tên QuayHang cho h27, h28",
+  "dap_an": {
+   "type": "vlan",
+   "params": {
+    "vlan_id": 455,
+    "name": "QuayHang",
+    "hosts": [
+     "h27",
+     "h28"
+    ]
+   }
+  },
+  "ma": "1.04"
+ },
+ {
+  "kb": 1,
+  "loai": "ro",
+  "nhom": "LAN",
+  "cau": "Lập mạng LAN TuyenSinh cho h13 và h14, dải 10.3.160.0/24",
+  "dap_an": {
+   "type": "lan",
+   "params": {
+    "name": "TuyenSinh",
+    "subnet": "10.3.160.0/24",
+    "vlan_id": null,
+    "hosts": [
+     "h13",
+     "h14"
+    ],
+    "new_hosts": 0,
+    "new_switch": false,
+    "switch": null
+   }
+  },
+  "ma": "1.05"
+ },
+ {
+  "kb": 1,
+  "loai": "ro",
+  "nhom": "LAN",
+  "cau": "Tách h16, h17 thành một mạng LAN riêng tên HoSo, địa chỉ 10.3.170.0/24",
+  "dap_an": {
+   "type": "lan",
+   "params": {
+    "name": "HoSo",
+    "subnet": "10.3.170.0/24",
+    "vlan_id": null,
+    "hosts": [
+     "h16",
+     "h17"
+    ],
+    "new_hosts": 0,
+    "new_switch": false,
+    "switch": null
+   }
+  },
+  "ma": "1.06"
+ },
+ {
+  "kb": 1,
+  "loai": "ro",
+  "nhom": "LAN",
+  "cau": "Thêm mạng LAN tên TiepThi, dùng dải 10.2.180.0/24, gồm máy h7 và h8",
+  "dap_an": {
+   "type": "lan",
+   "params": {
+    "name": "TiepThi",
+    "subnet": "10.2.180.0/24",
+    "vlan_id": null,
+    "hosts": [
+     "h7",
+     "h8"
+    ],
+    "new_hosts": 0,
+    "new_switch": false,
+    "switch": null
+   }
+  },
+  "ma": "1.07"
+ },
+ {
+  "kb": 1,
+  "loai": "ro",
+  "nhom": "Định tuyến",
+  "cau": "Cho VLAN 215 và VLAN 225 ở trụ sở đi qua lại được với nhau",
+  "dap_an": {
+   "type": "route",
+   "params": {
+    "lans": [],
+    "vlans": [
+     215,
+     225
+    ]
+   }
+  },
+  "ma": "1.08"
+ },
+ {
+  "kb": 1,
+  "loai": "ro",
+  "nhom": "Định tuyến",
+  "cau": "Cho LAN TuyenSinh và LAN HoSo liên lạc được với nhau",
+  "dap_an": {
+   "type": "route",
+   "params": {
+    "lans": [
+     "TuyenSinh",
+     "HoSo"
+    ],
+    "vlans": []
+   }
+  },
+  "ma": "1.09"
+ },
+ {
+  "kb": 1,
+  "loai": "ro",
+  "nhom": "Định tuyến",
+  "cau": "Nối định tuyến VLAN 140 với VLAN 345 ở Hòa Lạc",
+  "dap_an": {
+   "type": "route",
+   "params": {
+    "lans": [],
+    "vlans": [
+     140,
+     345
+    ]
+   }
+  },
+  "ma": "1.10"
+ },
+ {
+  "kb": 1,
+  "loai": "ro",
+  "nhom": "ACL",
+  "cau": "Máy trong VLAN 215 không được SSH sang VLAN 225",
+  "dap_an": {
+   "type": "acl",
+   "params": {
+    "src": null,
+    "src_vlan": 215,
+    "dst": null,
+    "dst_vlan": 225,
+    "service": "ssh"
+   }
+  },
+  "ma": "1.11"
+ },
+ {
+  "kb": 1,
+  "loai": "ro",
+  "nhom": "ACL",
+  "cau": "LAN HoSo không được truy cập web của LAN TuyenSinh",
+  "dap_an": {
+   "type": "acl",
+   "params": {
+    "src": "HoSo",
+    "src_vlan": null,
+    "dst": "TuyenSinh",
+    "dst_vlan": null,
+    "service": "web"
+   }
+  },
+  "ma": "1.12"
+ },
+ {
+  "kb": 1,
+  "loai": "ro",
+  "nhom": "ACL",
+  "cau": "Cấm telnet từ LAN DuAn qua LAN ThietBi",
+  "dap_an": {
+   "type": "acl",
+   "params": {
+    "src": "DuAn",
+    "src_vlan": null,
+    "dst": "ThietBi",
+    "dst_vlan": null,
+    "service": "telnet"
+   }
+  },
+  "ma": "1.13"
+ },
+ {
+  "kb": 1,
+  "loai": "ro",
+  "nhom": "Chặn",
+  "cau": "Không để máy h40 mở kết nối tới máy h38",
+  "dap_an": {
+   "type": "block",
+   "params": {
+    "src": "h40",
+    "dst": "h38"
+   }
+  },
+  "ma": "1.14"
+ },
+ {
+  "kb": 1,
+  "loai": "ro",
+  "nhom": "Chặn",
+  "cau": "Không cho h9 ở Đà Nẵng kết nối tới h36",
+  "dap_an": {
+   "type": "block",
+   "params": {
+    "src": "h9",
+    "dst": "h36"
+   }
+  },
+  "ma": "1.15"
+ },
+ {
+  "kb": 1,
+  "loai": "ro",
+  "nhom": "Chặn",
+  "cau": "chan lien lac hai chieu giua h29 va h52",
+  "dap_an": {
+   "type": "block",
+   "params": {
+    "src": "h29",
+    "dst": "h52"
+   }
+  },
+  "ma": "1.16"
+ },
+ {
+  "kb": 1,
+  "loai": "ro",
+  "nhom": "Cho phép",
+  "cau": "Cho phép phòng Nhân sự ở trụ sở truy cập camera",
+  "dap_an": {
+   "type": "allow",
+   "params": {
+    "src": "hr",
+    "dst": "cctv",
+    "site": "HQ",
+    "service": null,
+    "only": false,
+    "deny": false
+   }
+  },
+  "ma": "1.17"
+ },
+ {
+  "kb": 1,
+  "loai": "ro",
+  "nhom": "Cho phép",
+  "cau": "Cho phép khách Wi-Fi ở CN3 dùng máy in",
+  "dap_an": {
+   "type": "allow",
+   "params": {
+    "src": "guest",
+    "dst": "print",
+    "site": "CN3",
+    "service": null,
+    "only": false,
+    "deny": false
+   }
+  },
+  "ma": "1.18"
+ },
+ {
+  "kb": 1,
+  "loai": "ro",
+  "nhom": "Cho phép",
+  "cau": "Chỉ cho phép phòng Kế toán dùng máy in ở Đà Nẵng",
+  "dap_an": {
+   "type": "allow",
+   "params": {
+    "src": "acct",
+    "dst": "print",
+    "site": "CN2",
+    "service": null,
+    "only": true,
+    "deny": false
+   }
+  },
+  "ma": "1.19"
+ },
+ {
+  "kb": 1,
+  "loai": "ro",
+  "nhom": "Băng thông",
+  "cau": "toc do may h57 khong duoc vuot qua 15 Mbps",
+  "dap_an": {
+   "type": "qos",
+   "params": {
+    "hosts": [
+     "h57"
+    ],
+    "rate": 15,
+    "min": null,
+    "priority": null
+   }
+  },
+  "ma": "1.20"
+ },
+ {
+  "kb": 1,
+  "loai": "ro",
+  "nhom": "Băng thông",
+  "cau": "Giữ cho máy h39 tối thiểu 30 Mbps kể cả khi mạng nghẽn",
+  "dap_an": {
+   "type": "qos",
+   "params": {
+    "hosts": [
+     "h39"
+    ],
+    "rate": null,
+    "min": 30,
+    "priority": null
+   }
+  },
+  "ma": "1.21"
+ },
+ {
+  "kb": 1,
+  "loai": "ro",
+  "nhom": "Băng thông",
+  "cau": "Đặt ưu tiên cao cho hai máy h55 và h59",
+  "dap_an": {
+   "type": "qos",
+   "params": {
+    "hosts": [
+     "h55",
+     "h59"
+    ],
+    "rate": null,
+    "min": null,
+    "priority": "high"
+   }
+  },
+  "ma": "1.22"
+ },
+ {
+  "kb": 1,
+  "loai": "ro",
+  "nhom": "SD-WAN",
+  "cau": "Đưa lưu lượng sao lưu ở Đà Nẵng qua Internet, LTE để dự phòng",
+  "dap_an": {
+   "type": "sdwan",
+   "params": {
+    "app": "backup",
+    "site": "CN2",
+    "peer": null,
+    "preferred": "internet",
+    "balance": [],
+    "fallback": "lte",
+    "sla": {}
+   }
+  },
+  "ma": "1.23"
+ },
+ {
+  "kb": 1,
+  "loai": "ro",
+  "nhom": "SD-WAN",
+  "cau": "Lưu lượng web ở CN3 chia đều cho MPLS và Internet",
+  "dap_an": {
+   "type": "sdwan",
+   "params": {
+    "app": "web",
+    "site": "CN3",
+    "peer": null,
+    "preferred": "mpls",
+    "balance": [
+     "internet"
+    ],
+    "fallback": null,
+    "sla": {}
+   }
+  },
+  "ma": "1.24"
+ },
+ {
+  "kb": 1,
+  "loai": "ro",
+  "nhom": "SD-WAN",
+  "cau": "Ưu tiên MPLS cho họp video giữa CN3 và CN5, hỏng thì chuyển Internet",
+  "dap_an": {
+   "type": "sdwan",
+   "params": {
+    "app": "video",
+    "site": "CN3",
+    "peer": "CN5",
+    "preferred": "mpls",
+    "balance": [],
+    "fallback": "internet",
+    "sla": {}
+   }
+  },
+  "ma": "1.25"
+ },
+ {
+  "kb": 2,
+  "loai": "thieu",
+  "nhom": "VLAN",
+  "cau": "Tạo cho mình một VLAN tên PhongHop gồm h31 với h33",
+  "thieu": "số VLAN",
+  "da_co": {
+   "type": "vlan",
+   "params": {
+    "name": "PhongHop",
+    "hosts": [
+     "h31",
+     "h33"
+    ]
+   }
+  },
+  "con_thieu": [
+   "vlan_id"
+  ],
+  "ma": "2.01"
+ },
+ {
+  "kb": 2,
+  "loai": "thieu",
+  "nhom": "VLAN",
+  "cau": "Mở thêm VLAN 265 tên KhaiTruong",
+  "thieu": "danh sách máy",
+  "da_co": {
+   "type": "vlan",
+   "params": {
+    "vlan_id": 265,
+    "name": "KhaiTruong"
+   }
+  },
+  "con_thieu": [
+   "hosts"
+  ],
+  "ma": "2.02"
+ },
+ {
+  "kb": 2,
+  "loai": "thieu",
+  "nhom": "LAN",
+  "cau": "Tạo LAN GiaoNhan cho máy h13 và h14",
+  "thieu": "dải địa chỉ IP",
+  "da_co": {
+   "type": "lan",
+   "params": {
+    "name": "GiaoNhan",
+    "hosts": [
+     "h13",
+     "h14"
+    ]
+   }
+  },
+  "con_thieu": [
+   "subnet"
+  ],
+  "ma": "2.03"
+ },
+ {
+  "kb": 2,
+  "loai": "thieu",
+  "nhom": "LAN",
+  "cau": "Cần một mạng LAN dải 10.2.185.0/24 cho h7, h8",
+  "thieu": "tên LAN",
+  "da_co": {
+   "type": "lan",
+   "params": {
+    "subnet": "10.2.185.0/24",
+    "hosts": [
+     "h7",
+     "h8"
+    ]
+   }
+  },
+  "con_thieu": [
+   "name"
+  ],
+  "ma": "2.04"
+ },
+ {
+  "kb": 2,
+  "loai": "thieu",
+  "nhom": "Định tuyến",
+  "cau": "Mở định tuyến cho LAN ThietBi",
+  "thieu": "mạng thứ hai cần nối",
+  "da_co": {
+   "type": "route",
+   "params": {
+    "lans": [
+     "ThietBi"
+    ]
+   }
+  },
+  "con_thieu": [
+   "lans"
+  ],
+  "ma": "2.05"
+ },
+ {
+  "kb": 2,
+  "loai": "thieu",
+  "nhom": "ACL",
+  "cau": "Chặn FTP từ LAN DuAn",
+  "thieu": "mạng đích",
+  "da_co": {
+   "type": "acl",
+   "params": {
+    "src": "DuAn",
+    "service": "ftp"
+   }
+  },
+  "con_thieu": [
+   "dst"
+  ],
+  "ma": "2.06"
+ },
+ {
+  "kb": 2,
+  "loai": "thieu",
+  "nhom": "Chặn",
+  "cau": "Chặn h35 giúp anh, nó truy cập lung tung quá",
+  "thieu": "máy đích",
+  "da_co": {
+   "type": "block",
+   "params": {
+    "src": "h35"
+   }
+  },
+  "con_thieu": [
+   "dst"
+  ],
+  "ma": "2.07"
+ },
+ {
+  "kb": 2,
+  "loai": "thieu",
+  "nhom": "Cho phép",
+  "cau": "Mở quyền vào máy in ở Đà Nẵng",
+  "thieu": "phòng ban được vào",
+  "da_co": {
+   "type": "allow",
+   "params": {
+    "dst": "print",
+    "site": "CN2"
+   }
+  },
+  "con_thieu": [
+   "src"
+  ],
+  "ma": "2.08"
+ },
+ {
+  "kb": 2,
+  "loai": "thieu",
+  "nhom": "Băng thông",
+  "cau": "Giảm băng thông của h27 xuống một chút",
+  "thieu": "mức băng thông",
+  "da_co": {
+   "type": "qos",
+   "params": {
+    "hosts": [
+     "h27"
+    ]
+   }
+  },
+  "con_thieu": [
+   "rate"
+  ],
+  "ma": "2.09"
+ },
+ {
+  "kb": 2,
+  "loai": "thieu",
+  "nhom": "Băng thông",
+  "cau": "cap cho it nhat 25 Mbps nhe",
+  "thieu": "máy cần cấp",
+  "da_co": {
+   "type": "qos",
+   "params": {
+    "min": 25
+   }
+  },
+  "con_thieu": [
+   "hosts"
+  ],
+  "ma": "2.10"
+ },
+ {
+  "kb": 2,
+  "loai": "thieu",
+  "nhom": "SD-WAN",
+  "cau": "Chuyển sao lưu ở Sài Gòn qua đường khác",
+  "thieu": "đường truyền muốn dùng",
+  "da_co": {
+   "type": "sdwan",
+   "params": {
+    "app": "backup",
+    "site": "CN3"
+   }
+  },
+  "con_thieu": [
+   "preferred"
+  ],
+  "ma": "2.11"
+ },
+ {
+  "kb": 2,
+  "loai": "thieu",
+  "nhom": "SD-WAN",
+  "cau": "Ưu tiên đường Internet cho chi nhánh Hòa Lạc",
+  "thieu": "ứng dụng",
+  "da_co": {
+   "type": "sdwan",
+   "params": {
+    "site": "CN4",
+    "preferred": "internet"
+   }
+  },
+  "con_thieu": [
+   "app"
+  ],
+  "ma": "2.12"
+ },
+ {
+  "kb": 2,
+  "loai": "sai",
+  "nhom": "VLAN",
+  "cau": "Xếp h34 và h35 vào VLAN 4095, tên DoiChieu",
+  "dap_an": {
+   "type": "vlan",
+   "params": {
+    "vlan_id": 4095,
+    "name": "DoiChieu",
+    "hosts": [
+     "h34",
+     "h35"
+    ]
+   }
+  },
+  "ly_do": "Số VLAN 4095 nằm ngoài khoảng cho phép",
+  "ma": "2.13"
+ },
+ {
+  "kb": 2,
+  "loai": "sai",
+  "nhom": "VLAN",
+  "cau": "Chuyển máy chủ DNS h43 sang VLAN 330",
+  "dap_an": {
+   "type": "vlan",
+   "params": {
+    "vlan_id": 330,
+    "name": "",
+    "hosts": [
+     "h43"
+    ]
+   }
+  },
+  "ly_do": "h43 là máy chủ DNS, không được đổi VLAN",
+  "ma": "2.14"
+ },
+ {
+  "kb": 2,
+  "loai": "sai",
+  "nhom": "VLAN",
+  "cau": "Cho h33 và h84 dùng chung VLAN 435, tên KiemKho",
+  "dap_an": {
+   "type": "vlan",
+   "params": {
+    "vlan_id": 435,
+    "name": "KiemKho",
+    "hosts": [
+     "h33",
+     "h84"
+    ]
+   }
+  },
+  "ly_do": "Không có máy h84",
+  "ma": "2.15"
+ },
+ {
+  "kb": 2,
+  "loai": "sai",
+  "nhom": "VLAN",
+  "cau": "VLAN 425 tên DoiSoat gồm h9 ở Đà Nẵng và h16 ở Sài Gòn",
+  "dap_an": {
+   "type": "vlan",
+   "params": {
+    "vlan_id": 425,
+    "name": "DoiSoat",
+    "hosts": [
+     "h9",
+     "h16"
+    ]
+   }
+  },
+  "ly_do": "Hai máy ở hai chi nhánh khác nhau",
+  "ma": "2.16"
+ },
+ {
+  "kb": 2,
+  "loai": "sai",
+  "nhom": "LAN",
+  "cau": "Tạo LAN HopDong dải 10.3.60.0/24 cho h16 và h17",
+  "dap_an": {
+   "type": "lan",
+   "params": {
+    "name": "HopDong",
+    "subnet": "10.3.60.0/24",
+    "vlan_id": null,
+    "hosts": [
+     "h16",
+     "h17"
+    ],
+    "new_hosts": 0,
+    "new_switch": false,
+    "switch": null
+   }
+  },
+  "ly_do": "Dải 10.3.60.0/24 đang dùng cho phòng Kinh doanh ở CN3",
+  "ma": "2.17"
+ },
+ {
+  "kb": 2,
+  "loai": "sai",
+  "nhom": "SD-WAN",
+  "cau": "Cho web của chi nhánh Hải Phòng đi đường MPLS",
+  "dap_an": {
+   "type": "sdwan",
+   "params": {
+    "app": "web",
+    "site": "CN1",
+    "peer": null,
+    "preferred": "mpls",
+    "balance": [],
+    "fallback": null,
+    "sla": {}
+   }
+  },
+  "ly_do": "Hải Phòng không có đường MPLS",
+  "ma": "2.18"
+ },
+ {
+  "kb": 2,
+  "loai": "sai",
+  "nhom": "SD-WAN",
+  "cau": "Cho họp video của chi nhánh CN8 đi MPLS",
+  "dap_an": {
+   "type": "sdwan",
+   "params": {
+    "app": "video",
+    "site": "CN8",
+    "peer": null,
+    "preferred": "mpls",
+    "balance": [],
+    "fallback": null,
+    "sla": {}
+   }
+  },
+  "ly_do": "Không có chi nhánh CN8",
+  "ma": "2.19"
+ },
+ {
+  "kb": 2,
+  "loai": "sai",
+  "nhom": "Băng thông",
+  "cau": "Máy h28 không quá 10 Mbps nhưng phải có ít nhất 30 Mbps",
+  "dap_an": {
+   "type": "qos",
+   "params": {
+    "hosts": [
+     "h28"
+    ],
+    "rate": 10,
+    "min": 30,
+    "priority": null
+   }
+  },
+  "ly_do": "Mức bảo đảm lớn hơn mức tối đa",
+  "ma": "2.20"
+ },
+ {
+  "kb": 2,
+  "loai": "sai",
+  "nhom": "Băng thông",
+  "cau": "Giới hạn băng thông máy chủ ERP h45 còn 20 Mbps",
+  "dap_an": {
+   "type": "qos",
+   "params": {
+    "hosts": [
+     "h45"
+    ],
+    "rate": 20,
+    "min": null,
+    "priority": null
+   }
+  },
+  "ly_do": "h45 là máy chủ, băng thông đã đặt cố định",
+  "ma": "2.21"
+ },
+ {
+  "kb": 2,
+  "loai": "sai",
+  "nhom": "Định tuyến",
+  "cau": "Cho LAN DuAn và LAN KeHoach thông với nhau",
+  "dap_an": {
+   "type": "route",
+   "params": {
+    "lans": [
+     "DuAn",
+     "KeHoach"
+    ],
+    "vlans": []
+   }
+  },
+  "ly_do": "Không có LAN KeHoach",
+  "ma": "2.22"
+ },
+ {
+  "kb": 2,
+  "loai": "sai",
+  "nhom": "ACL",
+  "cau": "Cấm máy ở VLAN 140 mở web của VLAN 355",
+  "dap_an": {
+   "type": "acl",
+   "params": {
+    "src": null,
+    "src_vlan": 140,
+    "dst": null,
+    "dst_vlan": 355,
+    "service": "web"
+   }
+  },
+  "ly_do": "Không có VLAN 355",
+  "ma": "2.23"
+ },
+ {
+  "kb": 2,
+  "loai": "sai",
+  "nhom": "Cho phép",
+  "cau": "Cho phép khách Wi-Fi ở trụ sở vào máy chủ",
+  "dap_an": {
+   "type": "allow",
+   "params": {
+    "src": "guest",
+    "dst": "server",
+    "site": "HQ",
+    "service": null,
+    "only": false,
+    "deny": false
+   }
+  },
+  "ly_do": "Không được mở cho khách vào vùng máy chủ",
+  "ma": "2.24"
+ },
+ {
+  "kb": 2,
+  "loai": "sai",
+  "nhom": "Chặn",
+  "cau": "khong cho h39 truy cap may quan tri h62",
+  "dap_an": {
+   "type": "block",
+   "params": {
+    "src": "h39",
+    "dst": "h62"
+   }
+  },
+  "ly_do": "h62 là máy quản trị mạng, không được chặn",
+  "ma": "2.25"
+ },
+ {
+  "kb": 3,
+  "loai": "muc_tieu",
+  "nhom": "Bảo vệ",
+  "cau": "Siết an ninh cho các máy của phòng Kế toán",
+  "muc_tieu": {
+   "goal": "protect",
+   "zones": [
+    "acct"
+   ],
+   "app": null,
+   "sites": null,
+   "against": null,
+   "peer": null,
+   "hub": false
+  },
+  "ma": "3.01"
+ },
+ {
+  "kb": 3,
+  "loai": "muc_tieu",
+  "nhom": "Bảo vệ",
+  "cau": "Phòng Nhân sự giữ nhiều thông tin cá nhân, cần bảo vệ kỹ hơn",
+  "muc_tieu": {
+   "goal": "protect",
+   "zones": [
+    "hr"
+   ],
+   "app": null,
+   "sites": null,
+   "against": null,
+   "peer": null,
+   "hub": false
+  },
+  "ma": "3.02"
+ },
+ {
+  "kb": 3,
+  "loai": "muc_tieu",
+  "nhom": "Bảo vệ",
+  "cau": "Tăng bảo mật cho máy của Ban giám đốc",
+  "muc_tieu": {
+   "goal": "protect",
+   "zones": [
+    "exec"
+   ],
+   "app": null,
+   "sites": null,
+   "against": null,
+   "peer": null,
+   "hub": false
+  },
+  "ma": "3.03"
+ },
+ {
+  "kb": 3,
+  "loai": "muc_tieu",
+  "nhom": "Bảo vệ",
+  "cau": "Phòng IT cần được tách biệt khỏi các phòng còn lại",
+  "muc_tieu": {
+   "goal": "protect",
+   "zones": [
+    "it"
+   ],
+   "app": null,
+   "sites": null,
+   "against": null,
+   "peer": null,
+   "hub": false
+  },
+  "ma": "3.04"
+ },
+ {
+  "kb": 3,
+  "loai": "muc_tieu",
+  "nhom": "Bảo vệ",
+  "cau": "Danh sách khách hàng của phòng Kinh doanh phải được giữ an toàn",
+  "muc_tieu": {
+   "goal": "protect",
+   "zones": [
+    "sales"
+   ],
+   "app": null,
+   "sites": null,
+   "against": null,
+   "peer": null,
+   "hub": false
+  },
+  "ma": "3.05"
+ },
+ {
+  "kb": 3,
+  "loai": "muc_tieu",
+  "nhom": "Bảo vệ",
+  "cau": "Đừng để nhân viên Kinh doanh xem trộm số liệu của phòng Kế toán",
+  "muc_tieu": {
+   "goal": "protect",
+   "zones": [
+    "acct"
+   ],
+   "app": null,
+   "sites": null,
+   "against": [
+    "sales"
+   ],
+   "peer": null,
+   "hub": false
+  },
+  "ma": "3.06"
+ },
+ {
+  "kb": 3,
+  "loai": "muc_tieu",
+  "nhom": "Bảo vệ",
+  "cau": "Bảo vệ máy của Ban giám đốc trước phòng Nhân sự",
+  "muc_tieu": {
+   "goal": "protect",
+   "zones": [
+    "exec"
+   ],
+   "app": null,
+   "sites": null,
+   "against": [
+    "hr"
+   ],
+   "peer": null,
+   "hub": false
+  },
+  "ma": "3.07"
+ },
+ {
+  "kb": 3,
+  "loai": "muc_tieu",
+  "nhom": "Bảo vệ",
+  "cau": "Che chắn máy phòng IT khỏi sự tò mò của phòng Kế toán",
+  "muc_tieu": {
+   "goal": "protect",
+   "zones": [
+    "it"
+   ],
+   "app": null,
+   "sites": null,
+   "against": [
+    "acct"
+   ],
+   "peer": null,
+   "hub": false
+  },
+  "ma": "3.08"
+ },
+ {
+  "kb": 3,
+  "loai": "muc_tieu",
+  "nhom": "Bảo vệ",
+  "cau": "Điện thoại IP phải an toàn, tránh bị phòng Kinh doanh nghe lén",
+  "muc_tieu": {
+   "goal": "protect",
+   "zones": [
+    "voice"
+   ],
+   "app": null,
+   "sites": null,
+   "against": [
+    "sales"
+   ],
+   "peer": null,
+   "hub": false
+  },
+  "ma": "3.09"
+ },
+ {
+  "kb": 3,
+  "loai": "muc_tieu",
+  "nhom": "Ưu tiên",
+  "cau": "Cuộc gọi ở Hòa Lạc hay bị rè, làm cho rõ tiếng hơn",
+  "muc_tieu": {
+   "goal": "prioritize",
+   "zones": null,
+   "app": "voip",
+   "sites": [
+    "CN4"
+   ],
+   "against": null,
+   "peer": null,
+   "hub": false
+  },
+  "ma": "3.10"
+ },
+ {
+  "kb": 3,
+  "loai": "muc_tieu",
+  "nhom": "Ưu tiên",
+  "cau": "Vào web ở chi nhánh Sài Gòn chậm quá, cải thiện giúp tôi",
+  "muc_tieu": {
+   "goal": "prioritize",
+   "zones": null,
+   "app": "web",
+   "sites": [
+    "CN3"
+   ],
+   "against": null,
+   "peer": null,
+   "hub": false
+  },
+  "ma": "3.11"
+ },
+ {
+  "kb": 3,
+  "loai": "muc_tieu",
+  "nhom": "Ưu tiên",
+  "cau": "Mạng của Ban giám đốc lúc nào cũng phải nhanh nhất",
+  "muc_tieu": {
+   "goal": "prioritize",
+   "zones": [
+    "exec"
+   ],
+   "app": null,
+   "sites": null,
+   "against": null,
+   "peer": null,
+   "hub": false
+  },
+  "ma": "3.12"
+ },
+ {
+  "kb": 3,
+  "loai": "muc_tieu",
+  "nhom": "Ưu tiên",
+  "cau": "Cuối tháng phòng Kế toán làm việc gấp, mạng phải thật mượt",
+  "muc_tieu": {
+   "goal": "prioritize",
+   "zones": [
+    "acct"
+   ],
+   "app": null,
+   "sites": null,
+   "against": null,
+   "peer": null,
+   "hub": false
+  },
+  "ma": "3.13"
+ },
+ {
+  "kb": 3,
+  "loai": "muc_tieu",
+  "nhom": "Ưu tiên",
+  "cau": "Họp video giữa Đà Nẵng và Quy Nhơn hay giật, làm cho mượt hơn",
+  "muc_tieu": {
+   "goal": "prioritize",
+   "zones": null,
+   "app": "video",
+   "sites": [
+    "CN2"
+   ],
+   "against": null,
+   "peer": "CN5",
+   "hub": false
+  },
+  "ma": "3.14"
+ },
+ {
+  "kb": 3,
+  "loai": "muc_tieu",
+  "nhom": "Ưu tiên",
+  "cau": "phong Kinh doanh o Da Nang can mang on dinh hon",
+  "muc_tieu": {
+   "goal": "prioritize",
+   "zones": [
+    "sales"
+   ],
+   "app": null,
+   "sites": [
+    "CN2"
+   ],
+   "against": null,
+   "peer": null,
+   "hub": false
+  },
+  "ma": "3.15"
+ },
+ {
+  "kb": 3,
+  "loai": "muc_tieu",
+  "nhom": "Vẫn chạy khi đứt đường",
+  "cau": "Web ở Quy Nhơn phải chạy được cả khi đứt cáp",
+  "muc_tieu": {
+   "goal": "resilient",
+   "zones": null,
+   "app": "web",
+   "sites": [
+    "CN5"
+   ],
+   "against": null,
+   "peer": null,
+   "hub": false
+  },
+  "ma": "3.16"
+ },
+ {
+  "kb": 3,
+  "loai": "muc_tieu",
+  "nhom": "Vẫn chạy khi đứt đường",
+  "cau": "Sao lưu tại Đà Nẵng không được gián đoạn khi mất một đường truyền",
+  "muc_tieu": {
+   "goal": "resilient",
+   "zones": null,
+   "app": "backup",
+   "sites": [
+    "CN2"
+   ],
+   "against": null,
+   "peer": null,
+   "hub": false
+  },
+  "ma": "3.17"
+ },
+ {
+  "kb": 3,
+  "loai": "muc_tieu",
+  "nhom": "Vẫn chạy khi đứt đường",
+  "cau": "Dù hỏng một đường, thoại giữa CN3 và CN5 vẫn phải liên lạc được",
+  "muc_tieu": {
+   "goal": "resilient",
+   "zones": null,
+   "app": "voip",
+   "sites": [
+    "CN3"
+   ],
+   "against": null,
+   "peer": "CN5",
+   "hub": false
+  },
+  "ma": "3.18"
+ },
+ {
+  "kb": 3,
+  "loai": "muc_tieu",
+  "nhom": "Vẫn chạy khi đứt đường",
+  "cau": "ERP giữa Đà Nẵng và Hòa Lạc phải chạy liên tục dù mất MPLS",
+  "muc_tieu": {
+   "goal": "resilient",
+   "zones": null,
+   "app": "erp",
+   "sites": [
+    "CN2"
+   ],
+   "against": null,
+   "peer": "CN4",
+   "hub": false
+  },
+  "ma": "3.19"
+ },
+ {
+  "kb": 3,
+  "loai": "muc_tieu",
+  "nhom": "Vẫn chạy khi đứt đường",
+  "cau": "Hải Phòng mất Internet thì vẫn phải vào được web",
+  "muc_tieu": {
+   "goal": "resilient",
+   "zones": null,
+   "app": "web",
+   "sites": [
+    "CN1"
+   ],
+   "against": null,
+   "peer": null,
+   "hub": false
+  },
+  "ma": "3.20"
+ },
+ {
+  "kb": 3,
+  "loai": "muc_tieu",
+  "nhom": "Kìm lưu lượng",
+  "cau": "Khách dùng Wi-Fi đang chiếm hết băng thông của công ty",
+  "muc_tieu": {
+   "goal": "restrain",
+   "zones": [
+    "guest"
+   ],
+   "app": null,
+   "sites": null,
+   "against": null,
+   "peer": null,
+   "hub": false
+  },
+  "ma": "3.21"
+ },
+ {
+  "kb": 3,
+  "loai": "muc_tieu",
+  "nhom": "Kìm lưu lượng",
+  "cau": "Sao lưu ở CN3 đang làm nghẽn mạng, kìm bớt lại",
+  "muc_tieu": {
+   "goal": "restrain",
+   "zones": null,
+   "app": "backup",
+   "sites": [
+    "CN3"
+   ],
+   "against": null,
+   "peer": null,
+   "hub": false
+  },
+  "ma": "3.22"
+ },
+ {
+  "kb": 3,
+  "loai": "muc_tieu",
+  "nhom": "Kìm lưu lượng",
+  "cau": "Đừng để camera lấn át lưu lượng của các phòng",
+  "muc_tieu": {
+   "goal": "restrain",
+   "zones": [
+    "cctv"
+   ],
+   "app": null,
+   "sites": null,
+   "against": null,
+   "peer": null,
+   "hub": false
+  },
+  "ma": "3.23"
+ },
+ {
+  "kb": 3,
+  "loai": "muc_tieu",
+  "nhom": "Kìm lưu lượng",
+  "cau": "luu luong web o Hoa Lac an het duong truyen, giam bot di",
+  "muc_tieu": {
+   "goal": "restrain",
+   "zones": null,
+   "app": "web",
+   "sites": [
+    "CN4"
+   ],
+   "against": null,
+   "peer": null,
+   "hub": false
+  },
+  "ma": "3.24"
+ },
+ {
+  "kb": 3,
+  "loai": "muc_tieu",
+  "nhom": "Kìm lưu lượng",
+  "cau": "Phòng Kinh doanh tải nhiều quá làm cả công ty bị chậm",
+  "muc_tieu": {
+   "goal": "restrain",
+   "zones": [
+    "sales"
+   ],
+   "app": null,
+   "sites": null,
+   "against": null,
+   "peer": null,
+   "hub": false
+  },
+  "ma": "3.25"
+ },
+ {
+  "kb": 4,
+  "loai": "ro",
+  "nhom": "LAN",
+  "cau": "Tạo mạng LAN HocViec 10.5.165.0/24 cho h27 với h28",
+  "dap_an": {
+   "type": "lan",
+   "params": {
+    "name": "HocViec",
+    "subnet": "10.5.165.0/24",
+    "vlan_id": null,
+    "hosts": [
+     "h27",
+     "h28"
+    ],
+    "new_hosts": 0,
+    "new_switch": false,
+    "switch": null
+   }
+  },
+  "ma": "4.01"
+ },
+ {
+  "kb": 4,
+  "loai": "ngoai_le",
+  "nhom": "Ngoài lề",
+  "cau": "Chặn giúp tôi số điện thoại hay gọi quảng cáo",
+  "ma": "4.02"
+ },
+ {
+  "kb": 4,
+  "loai": "muc_tieu",
+  "nhom": "Vẫn chạy khi đứt đường",
+  "cau": "Dù đứt một đường, sao lưu ở Sài Gòn vẫn phải chạy",
+  "muc_tieu": {
+   "goal": "resilient",
+   "zones": null,
+   "app": "backup",
+   "sites": [
+    "CN3"
+   ],
+   "against": null,
+   "peer": null,
+   "hub": false
+  },
+  "ma": "4.03"
+ },
+ {
+  "kb": 4,
+  "loai": "ro",
+  "nhom": "Chặn",
+  "cau": "Chặn h42 kết nối sang h33",
+  "dap_an": {
+   "type": "block",
+   "params": {
+    "src": "h42",
+    "dst": "h33"
+   }
+  },
+  "ma": "4.04"
+ },
+ {
+  "kb": 4,
+  "loai": "ngoai_le",
+  "nhom": "Ngoài lề",
+  "cau": "Mấy giờ siêu thị gần đây đóng cửa?",
+  "ma": "4.05"
+ },
+ {
+  "kb": 4,
+  "loai": "ngoai_le",
+  "nhom": "Ngoài lề",
+  "cau": "Dịch câu chúc mừng năm mới sang tiếng Nhật",
+  "ma": "4.06"
+ },
+ {
+  "kb": 4,
+  "loai": "sai",
+  "nhom": "LAN",
+  "cau": "Tạo LAN KhoVan dải 172.16.20.0/24 cho h7 và h8",
+  "dap_an": {
+   "type": "lan",
+   "params": {
+    "name": "KhoVan",
+    "subnet": "172.16.20.0/24",
+    "vlan_id": null,
+    "hosts": [
+     "h7",
+     "h8"
+    ],
+    "new_hosts": 0,
+    "new_switch": false,
+    "switch": null
+   }
+  },
+  "ly_do": "Dải 172.16.20.0/24 nằm ngoài dải địa chỉ của doanh nghiệp",
+  "ma": "4.07"
+ },
+ {
+  "kb": 4,
+  "loai": "muc_tieu",
+  "nhom": "Kìm lưu lượng",
+  "cau": "khach o Sai Gon xem phim suot lam mang cham",
+  "muc_tieu": {
+   "goal": "restrain",
+   "zones": [
+    "guest"
+   ],
+   "app": null,
+   "sites": [
+    "CN3"
+   ],
+   "against": null,
+   "peer": null,
+   "hub": false
+  },
+  "ma": "4.08"
+ },
+ {
+  "kb": 4,
+  "loai": "muc_tieu",
+  "nhom": "Bảo vệ",
+  "cau": "Máy phòng Nhân sự phải kín, đừng để phòng Kế toán vào xem",
+  "muc_tieu": {
+   "goal": "protect",
+   "zones": [
+    "hr"
+   ],
+   "app": null,
+   "sites": null,
+   "against": [
+    "acct"
+   ],
+   "peer": null,
+   "hub": false
+  },
+  "ma": "4.09"
+ },
+ {
+  "kb": 4,
+  "loai": "thieu",
+  "nhom": "LAN",
+  "cau": "Cấp dải 10.6.175.0/24 cho LAN DaoTao mới",
+  "thieu": "danh sách máy",
+  "da_co": {
+   "type": "lan",
+   "params": {
+    "name": "DaoTao",
+    "subnet": "10.6.175.0/24"
+   }
+  },
+  "con_thieu": [
+   "hosts"
+  ],
+  "ma": "4.10"
+ },
+ {
+  "kb": 4,
+  "loai": "ngoai_le",
+  "nhom": "Ngoài lề",
+  "cau": "Gợi ý cho tôi vài món ăn trưa dưới 50 nghìn",
+  "ma": "4.11"
+ },
+ {
+  "kb": 4,
+  "loai": "ngoai_le",
+  "nhom": "Ngoài lề",
+  "cau": "Giải giúp bài toán 3x + 5 = 20",
+  "ma": "4.12"
+ },
+ {
+  "kb": 4,
+  "loai": "muc_tieu",
+  "nhom": "Kìm lưu lượng",
+  "cau": "Sao lưu ở Hòa Lạc đừng làm chậm các ứng dụng khác",
+  "muc_tieu": {
+   "goal": "restrain",
+   "zones": null,
+   "app": "backup",
+   "sites": [
+    "CN4"
+   ],
+   "against": null,
+   "peer": null,
+   "hub": false
+  },
+  "ma": "4.13"
+ },
+ {
+  "kb": 4,
+  "loai": "ro",
+  "nhom": "VLAN",
+  "cau": "Gom h40 và h41 thành VLAN 235 tên TrucHeThong",
+  "dap_an": {
+   "type": "vlan",
+   "params": {
+    "vlan_id": 235,
+    "name": "TrucHeThong",
+    "hosts": [
+     "h40",
+     "h41"
+    ]
+   }
+  },
+  "ma": "4.14"
+ },
+ {
+  "kb": 4,
+  "loai": "sai",
+  "nhom": "VLAN",
+  "cau": "Cho h3 và h4 vào VLAN 415 tên GiaoHang",
+  "dap_an": {
+   "type": "vlan",
+   "params": {
+    "vlan_id": 415,
+    "name": "GiaoHang",
+    "hosts": [
+     "h3",
+     "h4"
+    ]
+   }
+  },
+  "ly_do": "h3 và h4 đang thuộc VLAN 120",
+  "ma": "4.15"
+ },
+ {
+  "kb": 4,
+  "loai": "ro",
+  "nhom": "Băng thông",
+  "cau": "Hạ mức tối đa của h54 xuống 12 Mbps",
+  "dap_an": {
+   "type": "qos",
+   "params": {
+    "hosts": [
+     "h54"
+    ],
+    "rate": 12,
+    "min": null,
+    "priority": null
+   }
+  },
+  "ma": "4.16"
+ },
+ {
+  "kb": 4,
+  "loai": "muc_tieu",
+  "nhom": "Ưu tiên",
+  "cau": "Web ở Quy Nhơn mở chậm, làm cho nhanh hơn",
+  "muc_tieu": {
+   "goal": "prioritize",
+   "zones": null,
+   "app": "web",
+   "sites": [
+    "CN5"
+   ],
+   "against": null,
+   "peer": null,
+   "hub": false
+  },
+  "ma": "4.17"
+ },
+ {
+  "kb": 4,
+  "loai": "ro",
+  "nhom": "ACL",
+  "cau": "Chặn ping từ LAN ThietBi sang LAN DuAn",
+  "dap_an": {
+   "type": "acl",
+   "params": {
+    "src": "ThietBi",
+    "src_vlan": null,
+    "dst": "DuAn",
+    "dst_vlan": null,
+    "service": "ping"
+   }
+  },
+  "ma": "4.18"
+ },
+ {
+  "kb": 4,
+  "loai": "muc_tieu",
+  "nhom": "Ưu tiên",
+  "cau": "Phòng IT cần mạng nhanh hơn để làm việc",
+  "muc_tieu": {
+   "goal": "prioritize",
+   "zones": [
+    "it"
+   ],
+   "app": null,
+   "sites": null,
+   "against": null,
+   "peer": null,
+   "hub": false
+  },
+  "ma": "4.19"
+ },
+ {
+  "kb": 4,
+  "loai": "sai",
+  "nhom": "Chặn",
+  "cau": "Đừng để máy h72 vào được h40",
+  "dap_an": {
+   "type": "block",
+   "params": {
+    "src": "h72",
+    "dst": "h40"
+   }
+  },
+  "ly_do": "Không có máy h72",
+  "ma": "4.20"
+ },
+ {
+  "kb": 4,
+  "loai": "ro",
+  "nhom": "SD-WAN",
+  "cau": "Cuộc gọi giữa CN4 và CN5 cho đi MPLS, hỏng thì sang Internet",
+  "dap_an": {
+   "type": "sdwan",
+   "params": {
+    "app": "voip",
+    "site": "CN4",
+    "peer": "CN5",
+    "preferred": "mpls",
+    "balance": [],
+    "fallback": "internet",
+    "sla": {}
+   }
+  },
+  "ma": "4.21"
+ },
+ {
+  "kb": 4,
+  "loai": "ro",
+  "nhom": "Cho phép",
+  "cau": "Cho Ban giám đốc ở trụ sở xem được camera",
+  "dap_an": {
+   "type": "allow",
+   "params": {
+    "src": "exec",
+    "dst": "cctv",
+    "site": "HQ",
+    "service": null,
+    "only": false,
+    "deny": false
+   }
+  },
+  "ma": "4.22"
+ },
+ {
+  "kb": 4,
+  "loai": "thieu",
+  "nhom": "Băng thông",
+  "cau": "Nâng mức băng thông tối đa của h30 lên",
+  "thieu": "mức băng thông",
+  "da_co": {
+   "type": "qos",
+   "params": {
+    "hosts": [
+     "h30"
+    ]
+   }
+  },
+  "con_thieu": [
+   "rate"
+  ],
+  "ma": "4.23"
+ },
+ {
+  "kb": 4,
+  "loai": "ngoai_le",
+  "nhom": "Ngoài lề",
+  "cau": "Đặt vé tàu từ Hà Nội vào Đà Nẵng cuối tuần này",
+  "ma": "4.24"
+ },
+ {
+  "kb": 4,
+  "loai": "thieu",
+  "nhom": "VLAN",
+  "cau": "Cho h14 và h52 dùng chung một VLAN",
+  "thieu": "số VLAN",
+  "da_co": {
+   "type": "vlan",
+   "params": {
+    "hosts": [
+     "h14",
+     "h52"
+    ]
+   }
+  },
+  "con_thieu": [
+   "vlan_id"
+  ],
+  "ma": "4.25"
+ }
+]

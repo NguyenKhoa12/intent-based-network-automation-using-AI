@@ -1,0 +1,1057 @@
+{
+ "kb1_truoc": {
+  "luc": "17:00:20",
+  "suc_khoe": {
+   "dang_chay": true,
+   "day_mat": [],
+   "intent_bat": 13,
+   "tuan_thu": "compliant",
+   "canh_bao_mo": 0,
+   "phien_ban": 579
+  },
+  "intent": {
+   "135": [
+    "vlan",
+    "{\"hosts\": [\"h3\", \"h4\"], \"name\": \"KhoHang\", \"vlan_id\": 120}",
+    true,
+    "applied"
+   ],
+   "136": [
+    "vlan",
+    "{\"hosts\": [\"h21\", \"h22\"], \"name\": \"SaoLuuDR\", \"vlan_id\": 140}",
+    true,
+    "applied"
+   ],
+   "140": [
+    "sdwan",
+    "{\"app\": \"voip\", \"balance\": [], \"fallback\": \"internet\", \"peer\": null, \"preferred\": \"mpls\", \"site\": \"CN3\", \"sla\": {\"jitter\": 10.0, \"latency\": 60.0, \"loss\": 2.0}}",
+    true,
+    "applied"
+   ],
+   "141": [
+    "sdwan",
+    "{\"app\": \"web\", \"balance\": [\"internet\"], \"fallback\": \"lte\", \"peer\": null, \"preferred\": \"mpls\", \"site\": \"CN2\", \"sla\": {\"jitter\": 50.0, \"latency\": 250.0, \"loss\": 4.0}}",
+    true,
+    "applied"
+   ],
+   "142": [
+    "sdwan",
+    "{\"app\": \"voip\", \"balance\": [], \"fallback\": \"internet\", \"peer\": \"CN3\", \"preferred\": \"mpls\", \"site\": \"CN2\", \"sla\": {\"jitter\": 20, \"latency\": 100, \"loss\": 2}}",
+    true,
+    "applied"
+   ],
+   "143": [
+    "sdwan",
+    "{\"app\": \"video\", \"balance\": [], \"fallback\": null, \"peer\": null, \"preferred\": \"mpls\", \"site\": null, \"sla\": {\"jitter\": 30, \"latency\": 150, \"loss\": 2}}",
+    true,
+    "applied"
+   ],
+   "144": [
+    "lan",
+    "{\"hosts\": [\"h1\", \"h2\"], \"name\": \"DuAn\", \"new_hosts\": 0, \"new_switch\": false, \"subnet\": \"10.1.20.0/24\", \"switch\": null, \"vlan_id\": 20}",
+    true,
+    "applied"
+   ],
+   "145": [
+    "lan",
+    "{\"hosts\": [\"h5\", \"h6\"], \"name\": \"ThietBi\", \"new_hosts\": 0, \"new_switch\": false, \"subnet\": \"10.1.130.0/24\", \"switch\": null, \"vlan_id\": 130}",
+    true,
+    "applied"
+   ],
+   "146": [
+    "route",
+    "{\"lans\": [\"DuAn\", \"ThietBi\"], \"vlans\": []}",
+    true,
+    "applied"
+   ],
+   "147": [
+    "sdwan",
+    "{\"app\": \"erp\", \"balance\": [], \"fallback\": null, \"peer\": null, \"preferred\": \"mpls\", \"site\": null, \"sla\": {\"jitter\": 50, \"latency\": 200, \"loss\": 3}}",
+    true,
+    "applied"
+   ],
+   "148": [
+    "sdwan",
+    "{\"app\": \"voip\", \"balance\": [], \"fallback\": null, \"peer\": null, \"preferred\": \"internet\", \"site\": \"CN1\", \"sla\": {\"jitter\": 20, \"latency\": 100, \"loss\": 2}}",
+    true,
+    "applied"
+   ],
+   "149": [
+    "sdwan",
+    "{\"app\": \"voip\", \"balance\": [], \"fallback\": null, \"peer\": null, \"preferred\": \"mpls\", \"site\": \"CN2\", \"sla\": {\"jitter\": 20, \"latency\": 100, \"loss\": 2}}",
+    true,
+    "applied"
+   ],
+   "150": [
+    "sdwan",
+    "{\"app\": \"voip\", \"balance\": [], \"fallback\": null, \"peer\": null, \"preferred\": \"mpls\", \"site\": \"CN5\", \"sla\": {\"jitter\": 20, \"latency\": 100, \"loss\": 2}}",
+    true,
+    "applied"
+   ],
+   "201": [
+    "qos",
+    "{\"hosts\": [\"h54\", \"h57\", \"h67\"], \"min\": null, \"priority\": \"low\", \"rate\": 20}",
+    false,
+    "disabled"
+   ]
+  },
+  "ghi_chu": "chụp lại sau khi tạo lại ONOS và dựng lại mạng"
+ },
+ "kb1": {
+  "luc_xong": "17:07:30",
+  "tong_giay": 180,
+  "cung_luc": {
+   "so_intent": 25,
+   "ma": 200,
+   "dat": 25,
+   "phep_dat": 66,
+   "phep": 66,
+   "hong": []
+  },
+  "go": {
+   "giay": 171.73,
+   "so_lenh": 2058,
+   "hong": [],
+   "lech": [],
+   "khac_ban_dau": {}
+  },
+  "con_khac_tren_thiet_bi": {
+   "c2acc1.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c2acc1 — sao lưu lúc 2026-12-27 17:11:02 (#3953)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c2acc1 — sao lưu lúc 2026-12-27 16:48:53 (#3801)"
+    ]
+   },
+   "c2acc2.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c2acc2 — sao lưu lúc 2026-12-27 17:11:02 (#3954)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c2acc2 — sao lưu lúc 2026-12-26 12:26:01 (#2736)"
+    ]
+   },
+   "c2core1.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c2core1 — sao lưu lúc 2026-12-27 17:11:02 (#3955)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c2core1 — sao lưu lúc 2026-12-27 16:48:53 (#3802)"
+    ]
+   },
+   "c3acc1.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c3acc1 — sao lưu lúc 2026-12-27 17:11:02 (#3956)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c3acc1 — sao lưu lúc 2026-12-27 16:50:15 (#3853)"
+    ]
+   },
+   "c3acc2.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c3acc2 — sao lưu lúc 2026-12-27 17:11:02 (#3957)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c3acc2 — sao lưu lúc 2026-12-27 16:49:19 (#3833)"
+    ]
+   },
+   "c3core1.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c3core1 — sao lưu lúc 2026-12-27 17:11:02 (#3958)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c3core1 — sao lưu lúc 2026-12-27 16:49:19 (#3834)"
+    ]
+   },
+   "c3core2.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c3core2 — sao lưu lúc 2026-12-27 17:11:02 (#3959)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c3core2 — sao lưu lúc 2026-12-27 16:49:19 (#3835)"
+    ]
+   },
+   "c3dist1.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c3dist1 — sao lưu lúc 2026-12-27 17:11:02 (#3960)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c3dist1 — sao lưu lúc 2026-12-27 16:49:19 (#3836)"
+    ]
+   },
+   "c3dist2.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c3dist2 — sao lưu lúc 2026-12-27 17:11:02 (#3961)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c3dist2 — sao lưu lúc 2026-12-27 16:49:19 (#3837)"
+    ]
+   },
+   "c4leaf1.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c4leaf1 — sao lưu lúc 2026-12-27 17:11:02 (#3962)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c4leaf1 — sao lưu lúc 2026-12-27 16:50:15 (#3854)"
+    ]
+   },
+   "c4leaf4.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c4leaf4 — sao lưu lúc 2026-12-27 17:11:02 (#3963)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c4leaf4 — sao lưu lúc 2026-12-27 16:50:15 (#3855)"
+    ]
+   },
+   "c4vtep1.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c4vtep1 — sao lưu lúc 2026-12-27 17:11:02 (#3977)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c4vtep1 — sao lưu lúc 2026-12-27 16:50:15 (#3868)"
+    ]
+   },
+   "c4vtep2.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c4vtep2 — sao lưu lúc 2026-12-27 17:11:02 (#3978)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c4vtep2 — sao lưu lúc 2026-12-27 16:50:15 (#3869)"
+    ]
+   },
+   "c4vtep3.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c4vtep3 — sao lưu lúc 2026-12-27 17:11:02 (#3979)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c4vtep3 — sao lưu lúc 2026-12-27 16:50:15 (#3870)"
+    ]
+   },
+   "c4vtep4.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c4vtep4 — sao lưu lúc 2026-12-27 17:11:02 (#3980)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c4vtep4 — sao lưu lúc 2026-12-27 16:50:15 (#3871)"
+    ]
+   },
+   "c5s1.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c5s1 — sao lưu lúc 2026-12-27 17:11:02 (#3964)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c5s1 — sao lưu lúc 2026-12-27 16:50:15 (#3856)"
+    ]
+   },
+   "c5s2.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c5s2 — sao lưu lúc 2026-12-27 17:11:02 (#3965)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c5s2 — sao lưu lúc 2026-12-27 16:50:15 (#3857)"
+    ]
+   },
+   "c5s3.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c5s3 — sao lưu lúc 2026-12-27 17:11:02 (#3966)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c5s3 — sao lưu lúc 2026-12-20 01:00:51 (#828)"
+    ]
+   },
+   "c6acc1.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c6acc1 — sao lưu lúc 2026-12-27 17:11:02 (#3967)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c6acc1 — sao lưu lúc 2026-12-27 16:59:30 (#3882)"
+    ]
+   },
+   "c6acc2.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c6acc2 — sao lưu lúc 2026-12-27 17:11:02 (#3968)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c6acc2 — sao lưu lúc 2026-12-27 16:59:30 (#3883)"
+    ]
+   },
+   "c6acc3.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c6acc3 — sao lưu lúc 2026-12-27 17:11:02 (#3969)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c6acc3 — sao lưu lúc 2026-12-27 16:59:30 (#3884)"
+    ]
+   },
+   "c6acc4.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c6acc4 — sao lưu lúc 2026-12-27 17:11:02 (#3970)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c6acc4 — sao lưu lúc 2026-12-27 16:59:30 (#3885)"
+    ]
+   },
+   "c6core1.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c6core1 — sao lưu lúc 2026-12-27 17:11:02 (#3971)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c6core1 — sao lưu lúc 2026-12-27 16:50:15 (#3862)"
+    ]
+   },
+   "c6core2.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c6core2 — sao lưu lúc 2026-12-27 17:11:02 (#3972)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c6core2 — sao lưu lúc 2026-12-27 16:50:15 (#3863)"
+    ]
+   },
+   "c6edist1.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c6edist1 — sao lưu lúc 2026-12-27 17:11:02 (#3973)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c6edist1 — sao lưu lúc 2026-12-27 16:50:15 (#3864)"
+    ]
+   },
+   "c6edist2.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c6edist2 — sao lưu lúc 2026-12-27 17:11:02 (#3974)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c6edist2 — sao lưu lúc 2026-12-27 16:50:15 (#3865)"
+    ]
+   },
+   "c6l3s1.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c6l3s1 — sao lưu lúc 2026-12-27 17:11:02 (#3981)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c6l3s1 — sao lưu lúc 2026-12-27 16:50:15 (#3872)"
+    ]
+   },
+   "c6l3s2.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c6l3s2 — sao lưu lúc 2026-12-27 17:11:02 (#3982)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c6l3s2 — sao lưu lúc 2026-12-27 16:50:15 (#3873)"
+    ]
+   },
+   "c6srvacc1.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c6srvacc1 — sao lưu lúc 2026-12-27 17:11:02 (#3975)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c6srvacc1 — sao lưu lúc 2026-12-27 16:50:15 (#3866)"
+    ]
+   },
+   "c6srvacc2.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c6srvacc2 — sao lưu lúc 2026-12-27 17:11:02 (#3976)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c6srvacc2 — sao lưu lúc 2026-12-27 16:50:15 (#3867)"
+    ]
+   },
+   "h13.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — h13 — sao lưu lúc 2026-12-27 17:11:02 (#3985)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — h13 — sao lưu lúc 2026-12-27 16:49:19 (#3844)"
+    ]
+   },
+   "h14.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — h14 — sao lưu lúc 2026-12-27 17:11:02 (#3986)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — h14 — sao lưu lúc 2026-12-27 16:49:19 (#3845)"
+    ]
+   },
+   "h16.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — h16 — sao lưu lúc 2026-12-27 17:11:02 (#3987)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — h16 — sao lưu lúc 2026-12-27 16:48:53 (#3823)"
+    ]
+   },
+   "h17.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — h17 — sao lưu lúc 2026-12-27 17:11:02 (#3988)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — h17 — sao lưu lúc 2026-12-27 16:48:53 (#3824)"
+    ]
+   },
+   "h7.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — h7 — sao lưu lúc 2026-12-27 17:11:02 (#3983)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — h7 — sao lưu lúc 2026-12-27 16:48:53 (#3819)"
+    ]
+   },
+   "h8.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — h8 — sao lưu lúc 2026-12-27 17:11:02 (#3984)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — h8 — sao lưu lúc 2026-12-27 16:48:53 (#3820)"
+    ]
+   },
+   "r1.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — r1 — sao lưu lúc 2026-12-27 17:11:02 (#3989)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — r1 — sao lưu lúc 2026-12-27 16:49:19 (#3846)"
+    ]
+   },
+   "r2.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — r2 — sao lưu lúc 2026-12-27 17:11:02 (#3990)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — r2 — sao lưu lúc 2026-12-27 16:49:19 (#3847)"
+    ]
+   },
+   "r3.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — r3 — sao lưu lúc 2026-12-27 17:11:02 (#3991)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — r3 — sao lưu lúc 2026-12-27 16:49:19 (#3848)"
+    ]
+   },
+   "r4.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — r4 — sao lưu lúc 2026-12-27 17:11:02 (#3992)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — r4 — sao lưu lúc 2026-12-27 16:50:15 (#3874)"
+    ]
+   },
+   "r5.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — r5 — sao lưu lúc 2026-12-27 17:11:02 (#3993)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — r5 — sao lưu lúc 2026-12-27 16:50:15 (#3875)"
+    ]
+   },
+   "r6.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — r6 — sao lưu lúc 2026-12-27 17:11:02 (#3994)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — r6 — sao lưu lúc 2026-12-27 16:50:15 (#3876)"
+    ]
+   },
+   "r6b.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — r6b — sao lưu lúc 2026-12-27 17:11:02 (#3995)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — r6b — sao lưu lúc 2026-12-27 16:50:15 (#3877)"
+    ]
+   }
+  },
+  "khac_ban_dau": {},
+  "suc_khoe_sau": {
+   "dang_chay": true,
+   "day_mat": [],
+   "intent_bat": 13,
+   "tuan_thu": "unverified",
+   "canh_bao_mo": 0,
+   "phien_ban": 629
+  }
+ },
+ "kb2_truoc": {
+  "luc": "17:12:02",
+  "suc_khoe": {
+   "dang_chay": true,
+   "day_mat": [],
+   "intent_bat": 13,
+   "tuan_thu": "compliant",
+   "canh_bao_mo": 0,
+   "phien_ban": 629
+  },
+  "intent": {
+   "135": [
+    "vlan",
+    "{\"hosts\": [\"h3\", \"h4\"], \"name\": \"KhoHang\", \"vlan_id\": 120}",
+    true,
+    "applied"
+   ],
+   "136": [
+    "vlan",
+    "{\"hosts\": [\"h21\", \"h22\"], \"name\": \"SaoLuuDR\", \"vlan_id\": 140}",
+    true,
+    "applied"
+   ],
+   "140": [
+    "sdwan",
+    "{\"app\": \"voip\", \"balance\": [], \"fallback\": \"internet\", \"peer\": null, \"preferred\": \"mpls\", \"site\": \"CN3\", \"sla\": {\"jitter\": 10.0, \"latency\": 60.0, \"loss\": 2.0}}",
+    true,
+    "applied"
+   ],
+   "141": [
+    "sdwan",
+    "{\"app\": \"web\", \"balance\": [\"internet\"], \"fallback\": \"lte\", \"peer\": null, \"preferred\": \"mpls\", \"site\": \"CN2\", \"sla\": {\"jitter\": 50.0, \"latency\": 250.0, \"loss\": 4.0}}",
+    true,
+    "applied"
+   ],
+   "142": [
+    "sdwan",
+    "{\"app\": \"voip\", \"balance\": [], \"fallback\": \"internet\", \"peer\": \"CN3\", \"preferred\": \"mpls\", \"site\": \"CN2\", \"sla\": {\"jitter\": 20, \"latency\": 100, \"loss\": 2}}",
+    true,
+    "applied"
+   ],
+   "143": [
+    "sdwan",
+    "{\"app\": \"video\", \"balance\": [], \"fallback\": null, \"peer\": null, \"preferred\": \"mpls\", \"site\": null, \"sla\": {\"jitter\": 30, \"latency\": 150, \"loss\": 2}}",
+    true,
+    "applied"
+   ],
+   "144": [
+    "lan",
+    "{\"hosts\": [\"h1\", \"h2\"], \"name\": \"DuAn\", \"new_hosts\": 0, \"new_switch\": false, \"subnet\": \"10.1.20.0/24\", \"switch\": null, \"vlan_id\": 20}",
+    true,
+    "applied"
+   ],
+   "145": [
+    "lan",
+    "{\"hosts\": [\"h5\", \"h6\"], \"name\": \"ThietBi\", \"new_hosts\": 0, \"new_switch\": false, \"subnet\": \"10.1.130.0/24\", \"switch\": null, \"vlan_id\": 130}",
+    true,
+    "applied"
+   ],
+   "146": [
+    "route",
+    "{\"lans\": [\"DuAn\", \"ThietBi\"], \"vlans\": []}",
+    true,
+    "applied"
+   ],
+   "147": [
+    "sdwan",
+    "{\"app\": \"erp\", \"balance\": [], \"fallback\": null, \"peer\": null, \"preferred\": \"mpls\", \"site\": null, \"sla\": {\"jitter\": 50, \"latency\": 200, \"loss\": 3}}",
+    true,
+    "applied"
+   ],
+   "148": [
+    "sdwan",
+    "{\"app\": \"voip\", \"balance\": [], \"fallback\": null, \"peer\": null, \"preferred\": \"internet\", \"site\": \"CN1\", \"sla\": {\"jitter\": 20, \"latency\": 100, \"loss\": 2}}",
+    true,
+    "applied"
+   ],
+   "149": [
+    "sdwan",
+    "{\"app\": \"voip\", \"balance\": [], \"fallback\": null, \"peer\": null, \"preferred\": \"mpls\", \"site\": \"CN2\", \"sla\": {\"jitter\": 20, \"latency\": 100, \"loss\": 2}}",
+    true,
+    "applied"
+   ],
+   "150": [
+    "sdwan",
+    "{\"app\": \"voip\", \"balance\": [], \"fallback\": null, \"peer\": null, \"preferred\": \"mpls\", \"site\": \"CN5\", \"sla\": {\"jitter\": 20, \"latency\": 100, \"loss\": 2}}",
+    true,
+    "applied"
+   ],
+   "201": [
+    "qos",
+    "{\"hosts\": [\"h54\", \"h57\", \"h67\"], \"min\": null, \"priority\": \"low\", \"rate\": 20}",
+    false,
+    "disabled"
+   ]
+  }
+ },
+ "kb2": {
+  "luc_xong": "17:15:53",
+  "tong_giay": 231,
+  "con_khac_tren_thiet_bi": {},
+  "khac_ban_dau": {},
+  "suc_khoe_sau": {
+   "dang_chay": true,
+   "day_mat": [],
+   "intent_bat": 13,
+   "tuan_thu": "compliant",
+   "canh_bao_mo": 0,
+   "phien_ban": 629
+  }
+ },
+ "kb3_truoc": {
+  "luc": "17:16:14",
+  "suc_khoe": {
+   "dang_chay": true,
+   "day_mat": [],
+   "intent_bat": 13,
+   "tuan_thu": "compliant",
+   "canh_bao_mo": 0,
+   "phien_ban": 629
+  },
+  "intent": {
+   "135": [
+    "vlan",
+    "{\"hosts\": [\"h3\", \"h4\"], \"name\": \"KhoHang\", \"vlan_id\": 120}",
+    true,
+    "applied"
+   ],
+   "136": [
+    "vlan",
+    "{\"hosts\": [\"h21\", \"h22\"], \"name\": \"SaoLuuDR\", \"vlan_id\": 140}",
+    true,
+    "applied"
+   ],
+   "140": [
+    "sdwan",
+    "{\"app\": \"voip\", \"balance\": [], \"fallback\": \"internet\", \"peer\": null, \"preferred\": \"mpls\", \"site\": \"CN3\", \"sla\": {\"jitter\": 10.0, \"latency\": 60.0, \"loss\": 2.0}}",
+    true,
+    "applied"
+   ],
+   "141": [
+    "sdwan",
+    "{\"app\": \"web\", \"balance\": [\"internet\"], \"fallback\": \"lte\", \"peer\": null, \"preferred\": \"mpls\", \"site\": \"CN2\", \"sla\": {\"jitter\": 50.0, \"latency\": 250.0, \"loss\": 4.0}}",
+    true,
+    "applied"
+   ],
+   "142": [
+    "sdwan",
+    "{\"app\": \"voip\", \"balance\": [], \"fallback\": \"internet\", \"peer\": \"CN3\", \"preferred\": \"mpls\", \"site\": \"CN2\", \"sla\": {\"jitter\": 20, \"latency\": 100, \"loss\": 2}}",
+    true,
+    "applied"
+   ],
+   "143": [
+    "sdwan",
+    "{\"app\": \"video\", \"balance\": [], \"fallback\": null, \"peer\": null, \"preferred\": \"mpls\", \"site\": null, \"sla\": {\"jitter\": 30, \"latency\": 150, \"loss\": 2}}",
+    true,
+    "applied"
+   ],
+   "144": [
+    "lan",
+    "{\"hosts\": [\"h1\", \"h2\"], \"name\": \"DuAn\", \"new_hosts\": 0, \"new_switch\": false, \"subnet\": \"10.1.20.0/24\", \"switch\": null, \"vlan_id\": 20}",
+    true,
+    "applied"
+   ],
+   "145": [
+    "lan",
+    "{\"hosts\": [\"h5\", \"h6\"], \"name\": \"ThietBi\", \"new_hosts\": 0, \"new_switch\": false, \"subnet\": \"10.1.130.0/24\", \"switch\": null, \"vlan_id\": 130}",
+    true,
+    "applied"
+   ],
+   "146": [
+    "route",
+    "{\"lans\": [\"DuAn\", \"ThietBi\"], \"vlans\": []}",
+    true,
+    "applied"
+   ],
+   "147": [
+    "sdwan",
+    "{\"app\": \"erp\", \"balance\": [], \"fallback\": null, \"peer\": null, \"preferred\": \"mpls\", \"site\": null, \"sla\": {\"jitter\": 50, \"latency\": 200, \"loss\": 3}}",
+    true,
+    "applied"
+   ],
+   "148": [
+    "sdwan",
+    "{\"app\": \"voip\", \"balance\": [], \"fallback\": null, \"peer\": null, \"preferred\": \"internet\", \"site\": \"CN1\", \"sla\": {\"jitter\": 20, \"latency\": 100, \"loss\": 2}}",
+    true,
+    "applied"
+   ],
+   "149": [
+    "sdwan",
+    "{\"app\": \"voip\", \"balance\": [], \"fallback\": null, \"peer\": null, \"preferred\": \"mpls\", \"site\": \"CN2\", \"sla\": {\"jitter\": 20, \"latency\": 100, \"loss\": 2}}",
+    true,
+    "applied"
+   ],
+   "150": [
+    "sdwan",
+    "{\"app\": \"voip\", \"balance\": [], \"fallback\": null, \"peer\": null, \"preferred\": \"mpls\", \"site\": \"CN5\", \"sla\": {\"jitter\": 20, \"latency\": 100, \"loss\": 2}}",
+    true,
+    "applied"
+   ],
+   "201": [
+    "qos",
+    "{\"hosts\": [\"h54\", \"h57\", \"h67\"], \"min\": null, \"priority\": \"low\", \"rate\": 20}",
+    false,
+    "disabled"
+   ]
+  }
+ },
+ "kb3": {
+  "luc_xong": "17:26:18",
+  "tong_giay": 603,
+  "con_khac_tren_thiet_bi": {
+   "c3acc2.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c3acc2 — sao lưu lúc 2026-12-27 17:26:28 (#4062)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c3acc2 — sao lưu lúc 2026-12-27 17:11:02 (#3957)"
+    ]
+   },
+   "c6acc1.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c6acc1 — sao lưu lúc 2026-12-27 17:26:28 (#4063)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c6acc1 — sao lưu lúc 2026-12-27 17:11:02 (#3967)"
+    ]
+   },
+   "c6acc3.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c6acc3 — sao lưu lúc 2026-12-27 17:26:28 (#4064)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c6acc3 — sao lưu lúc 2026-12-27 17:11:02 (#3969)"
+    ]
+   },
+   "c6l3s1.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c6l3s1 — sao lưu lúc 2026-12-27 17:24:21 (#4044)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c6l3s1 — sao lưu lúc 2026-12-27 17:11:02 (#3981)"
+    ]
+   },
+   "c6l3s2.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c6l3s2 — sao lưu lúc 2026-12-27 17:24:21 (#4045)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c6l3s2 — sao lưu lúc 2026-12-27 17:11:02 (#3982)"
+    ]
+   },
+   "r1.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — r1 — sao lưu lúc 2026-12-27 17:25:06 (#4060)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — r1 — sao lưu lúc 2026-12-27 17:11:02 (#3989)"
+    ]
+   },
+   "r2.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — r2 — sao lưu lúc 2026-12-27 17:24:43 (#4054)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — r2 — sao lưu lúc 2026-12-27 17:11:02 (#3990)"
+    ]
+   },
+   "r3.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — r3 — sao lưu lúc 2026-12-27 17:24:21 (#4048)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — r3 — sao lưu lúc 2026-12-27 17:11:02 (#3991)"
+    ]
+   },
+   "r4.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — r4 — sao lưu lúc 2026-12-27 17:24:43 (#4055)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — r4 — sao lưu lúc 2026-12-27 17:11:02 (#3992)"
+    ]
+   },
+   "r5.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — r5 — sao lưu lúc 2026-12-27 17:24:21 (#4050)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — r5 — sao lưu lúc 2026-12-27 17:11:02 (#3993)"
+    ]
+   },
+   "r6.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — r6 — sao lưu lúc 2026-12-27 17:25:06 (#4061)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — r6 — sao lưu lúc 2026-12-27 17:11:02 (#3994)"
+    ]
+   },
+   "r6b.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — r6b — sao lưu lúc 2026-12-27 17:24:21 (#4052)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — r6b — sao lưu lúc 2026-12-27 17:11:02 (#3995)"
+    ]
+   }
+  },
+  "khac_ban_dau": {},
+  "suc_khoe_sau": {
+   "dang_chay": true,
+   "day_mat": [],
+   "intent_bat": 13,
+   "tuan_thu": "compliant",
+   "canh_bao_mo": 0,
+   "phien_ban": 689
+  }
+ },
+ "kb4_truoc": {
+  "luc": "17:26:38",
+  "suc_khoe": {
+   "dang_chay": true,
+   "day_mat": [],
+   "intent_bat": 13,
+   "tuan_thu": "compliant",
+   "canh_bao_mo": 0,
+   "phien_ban": 689
+  },
+  "intent": {
+   "135": [
+    "vlan",
+    "{\"hosts\": [\"h3\", \"h4\"], \"name\": \"KhoHang\", \"vlan_id\": 120}",
+    true,
+    "applied"
+   ],
+   "136": [
+    "vlan",
+    "{\"hosts\": [\"h21\", \"h22\"], \"name\": \"SaoLuuDR\", \"vlan_id\": 140}",
+    true,
+    "applied"
+   ],
+   "140": [
+    "sdwan",
+    "{\"app\": \"voip\", \"balance\": [], \"fallback\": \"internet\", \"peer\": null, \"preferred\": \"mpls\", \"site\": \"CN3\", \"sla\": {\"jitter\": 10.0, \"latency\": 60.0, \"loss\": 2.0}}",
+    true,
+    "applied"
+   ],
+   "141": [
+    "sdwan",
+    "{\"app\": \"web\", \"balance\": [\"internet\"], \"fallback\": \"lte\", \"peer\": null, \"preferred\": \"mpls\", \"site\": \"CN2\", \"sla\": {\"jitter\": 50.0, \"latency\": 250.0, \"loss\": 4.0}}",
+    true,
+    "applied"
+   ],
+   "142": [
+    "sdwan",
+    "{\"app\": \"voip\", \"balance\": [], \"fallback\": \"internet\", \"peer\": \"CN3\", \"preferred\": \"mpls\", \"site\": \"CN2\", \"sla\": {\"jitter\": 20, \"latency\": 100, \"loss\": 2}}",
+    true,
+    "applied"
+   ],
+   "143": [
+    "sdwan",
+    "{\"app\": \"video\", \"balance\": [], \"fallback\": null, \"peer\": null, \"preferred\": \"mpls\", \"site\": null, \"sla\": {\"jitter\": 30, \"latency\": 150, \"loss\": 2}}",
+    true,
+    "applied"
+   ],
+   "144": [
+    "lan",
+    "{\"hosts\": [\"h1\", \"h2\"], \"name\": \"DuAn\", \"new_hosts\": 0, \"new_switch\": false, \"subnet\": \"10.1.20.0/24\", \"switch\": null, \"vlan_id\": 20}",
+    true,
+    "applied"
+   ],
+   "145": [
+    "lan",
+    "{\"hosts\": [\"h5\", \"h6\"], \"name\": \"ThietBi\", \"new_hosts\": 0, \"new_switch\": false, \"subnet\": \"10.1.130.0/24\", \"switch\": null, \"vlan_id\": 130}",
+    true,
+    "applied"
+   ],
+   "146": [
+    "route",
+    "{\"lans\": [\"DuAn\", \"ThietBi\"], \"vlans\": []}",
+    true,
+    "applied"
+   ],
+   "147": [
+    "sdwan",
+    "{\"app\": \"erp\", \"balance\": [], \"fallback\": null, \"peer\": null, \"preferred\": \"mpls\", \"site\": null, \"sla\": {\"jitter\": 50, \"latency\": 200, \"loss\": 3}}",
+    true,
+    "applied"
+   ],
+   "148": [
+    "sdwan",
+    "{\"app\": \"voip\", \"balance\": [], \"fallback\": null, \"peer\": null, \"preferred\": \"internet\", \"site\": \"CN1\", \"sla\": {\"jitter\": 20, \"latency\": 100, \"loss\": 2}}",
+    true,
+    "applied"
+   ],
+   "149": [
+    "sdwan",
+    "{\"app\": \"voip\", \"balance\": [], \"fallback\": null, \"peer\": null, \"preferred\": \"mpls\", \"site\": \"CN2\", \"sla\": {\"jitter\": 20, \"latency\": 100, \"loss\": 2}}",
+    true,
+    "applied"
+   ],
+   "150": [
+    "sdwan",
+    "{\"app\": \"voip\", \"balance\": [], \"fallback\": null, \"peer\": null, \"preferred\": \"mpls\", \"site\": \"CN5\", \"sla\": {\"jitter\": 20, \"latency\": 100, \"loss\": 2}}",
+    true,
+    "applied"
+   ],
+   "201": [
+    "qos",
+    "{\"hosts\": [\"h54\", \"h57\", \"h67\"], \"min\": null, \"priority\": \"low\", \"rate\": 20}",
+    false,
+    "disabled"
+   ]
+  }
+ },
+ "kb4": {
+  "luc_xong": "17:32:39",
+  "tong_giay": 360,
+  "con_khac_tren_thiet_bi": {
+   "c4vtep1.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c4vtep1 — sao lưu lúc 2026-12-27 17:30:33 (#4101)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c4vtep1 — sao lưu lúc 2026-12-27 17:11:02 (#3977)"
+    ]
+   },
+   "c4vtep2.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c4vtep2 — sao lưu lúc 2026-12-27 17:30:33 (#4102)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c4vtep2 — sao lưu lúc 2026-12-27 17:11:02 (#3978)"
+    ]
+   },
+   "c4vtep3.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c4vtep3 — sao lưu lúc 2026-12-27 17:30:33 (#4103)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c4vtep3 — sao lưu lúc 2026-12-27 17:11:02 (#3979)"
+    ]
+   },
+   "c4vtep4.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c4vtep4 — sao lưu lúc 2026-12-27 17:30:33 (#4104)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c4vtep4 — sao lưu lúc 2026-12-27 17:11:02 (#3980)"
+    ]
+   },
+   "c6acc1.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c6acc1 — sao lưu lúc 2026-12-27 17:30:33 (#4091)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c6acc1 — sao lưu lúc 2026-12-27 17:26:28 (#4063)"
+    ]
+   },
+   "c6acc2.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c6acc2 — sao lưu lúc 2026-12-27 17:30:33 (#4092)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c6acc2 — sao lưu lúc 2026-12-27 17:11:02 (#3968)"
+    ]
+   },
+   "c6acc3.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c6acc3 — sao lưu lúc 2026-12-27 17:30:33 (#4093)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c6acc3 — sao lưu lúc 2026-12-27 17:26:28 (#4064)"
+    ]
+   },
+   "c6acc4.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c6acc4 — sao lưu lúc 2026-12-27 17:30:33 (#4094)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c6acc4 — sao lưu lúc 2026-12-27 17:11:02 (#3970)"
+    ]
+   },
+   "c6core1.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c6core1 — sao lưu lúc 2026-12-27 17:30:33 (#4095)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c6core1 — sao lưu lúc 2026-12-27 17:11:02 (#3971)"
+    ]
+   },
+   "c6core2.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c6core2 — sao lưu lúc 2026-12-27 17:30:33 (#4096)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c6core2 — sao lưu lúc 2026-12-27 17:11:02 (#3972)"
+    ]
+   },
+   "c6edist1.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c6edist1 — sao lưu lúc 2026-12-27 17:30:33 (#4097)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c6edist1 — sao lưu lúc 2026-12-27 17:11:02 (#3973)"
+    ]
+   },
+   "c6edist2.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c6edist2 — sao lưu lúc 2026-12-27 17:30:33 (#4098)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c6edist2 — sao lưu lúc 2026-12-27 17:11:02 (#3974)"
+    ]
+   },
+   "c6l3s1.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c6l3s1 — sao lưu lúc 2026-12-27 17:30:33 (#4105)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c6l3s1 — sao lưu lúc 2026-12-27 17:24:21 (#4044)"
+    ]
+   },
+   "c6l3s2.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c6l3s2 — sao lưu lúc 2026-12-27 17:30:33 (#4106)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c6l3s2 — sao lưu lúc 2026-12-27 17:24:21 (#4045)"
+    ]
+   },
+   "c6srvacc1.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c6srvacc1 — sao lưu lúc 2026-12-27 17:30:33 (#4099)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c6srvacc1 — sao lưu lúc 2026-12-27 17:11:02 (#3975)"
+    ]
+   },
+   "c6srvacc2.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — c6srvacc2 — sao lưu lúc 2026-12-27 17:30:33 (#4100)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — c6srvacc2 — sao lưu lúc 2026-12-27 17:11:02 (#3976)"
+    ]
+   },
+   "r3.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — r3 — sao lưu lúc 2026-12-27 17:27:53 (#4069)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — r3 — sao lưu lúc 2026-12-27 17:24:21 (#4048)"
+    ]
+   },
+   "r6.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — r6 — sao lưu lúc 2026-12-27 17:30:33 (#4107)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — r6 — sao lưu lúc 2026-12-27 17:25:06 (#4061)"
+    ]
+   },
+   "r6b.txt": {
+    "them": [
+     "! Mạng doanh nghiệp — r6b — sao lưu lúc 2026-12-27 17:30:33 (#4108)"
+    ],
+    "mat": [
+     "! Mạng doanh nghiệp — r6b — sao lưu lúc 2026-12-27 17:24:21 (#4052)"
+    ]
+   }
+  },
+  "khac_ban_dau": {},
+  "suc_khoe_sau": {
+   "dang_chay": true,
+   "day_mat": [],
+   "intent_bat": 13,
+   "tuan_thu": "compliant",
+   "canh_bao_mo": 0,
+   "phien_ban": 713
+  }
+ }
+}

@@ -137,12 +137,12 @@ function ManualCommands({ live, names, canWrite }) {
 }
 
 // Tình trạng mạng mô phỏng và lệnh dùng trong máy ảo
-function Lab({ net, liveData, ctl, refreshCtl, canControl, canWrite, org, skipped, names, networkKey }) {
+function Lab({ net, live, liveData, ctl, refreshCtl, canControl, canWrite, org, skipped, names, networkKey }) {
   const onos = liveData?.switch === 'onos'
   return (
     <div className="page">
       <div className="card" style={{ marginBottom: 16 }}>
-        <RunPanel net={net} ctl={ctl} refreshCtl={refreshCtl} org={org} />
+        <RunPanel net={net} live={live} ctl={ctl} refreshCtl={refreshCtl} org={org} />
         {skipped.length > 0 && (
           <p className="small muted" style={{ margin: '0 20px 12px' }}>
             Bỏ qua: {skipped.map((s) => `${s.file} (${s.reason})`).join('; ')}
@@ -171,7 +171,7 @@ export default function LabPage() {
   const { files, net } = v
   const skipped = [...(files?.skipped ?? []), ...(files?.networks.filter((n) => n.error).map((n) => ({ file: n.file, reason: n.error })) ?? [])]
   return (
-    <Lab net={net} liveData={v.liveData} ctl={v.ctl} refreshCtl={v.refreshCtl} canControl={v.manage}
+    <Lab net={net} live={v.live} liveData={v.liveData} ctl={v.ctl} refreshCtl={v.refreshCtl} canControl={v.manage}
       canWrite={v.canWrite} org={v.scope.data?.org?.name} skipped={skipped} names={v.names}
       networkKey={v.isRunning ? v.key : null} />
   )

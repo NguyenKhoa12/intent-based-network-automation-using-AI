@@ -98,7 +98,7 @@ export default function AppLayout() {
                   <span className="live-net-meta">{linksDown ? `${linksDown}/${liveLinks.length} liên kết mất` : `${liveLinks.length} liên kết lên`}</span>
                 </>
               ) : (
-                <span>Mạng chưa chạy</span>
+                <span>Chưa chạy mạng</span>
               )}
             </Link>
           )}

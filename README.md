@@ -115,6 +115,7 @@ frontend/src/
   pages/          mỗi trang một thư mục, trùng với đường dẫn trên web
   components/     thành phần dùng chung
   api/ data/      gọi backend, dữ liệu dùng chung giữa các trang
+thuc_nghiem/      100 câu của bốn kịch bản, chương trình đo và kết quả
 ```
 
 ## Cài đặt và chạy
@@ -237,6 +238,8 @@ python3 baselines/sw01_eval.py
 
 Theo thứ tự, các lệnh trên đo độ chính xác của bộ hiểu câu, đo mô hình đối chứng điều khiển thẳng qua ONOS, đo thời gian
 gián đoạn của gateway, chạy kịch bản sự cố có nhãn, và đo khả năng dự đoán đường WAN sắp kém.
+
+Thực nghiệm bốn kịch bản với 100 câu yêu cầu nằm ở [thuc_nghiem](thuc_nghiem/README.md).
 
 ## Giới hạn
 
@@ -364,6 +367,7 @@ frontend/src/
   pages/          one folder per page, matching the URL
   components/     shared components
   api/ data/      backend calls, data shared between pages
+thuc_nghiem/      100 requests in four scenarios, the measurement program and the results
 ```
 
 ## Installation
@@ -471,6 +475,8 @@ python3 baselines/sw01_eval.py
 
 In order, they measure how accurately sentences are understood, measure the baseline that controls ONOS directly, measure
 gateway interruption time, run labelled fault scenarios, and measure the prediction of WAN degradation.
+
+The experiment with 100 requests in four scenarios is in [thuc_nghiem](thuc_nghiem/README.md).
 
 ## Limitations
 

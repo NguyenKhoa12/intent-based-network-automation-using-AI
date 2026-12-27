@@ -2,19 +2,31 @@ import { useSyncExternalStore } from 'react'
 import { getLive } from './networks'
 
 const INTERVAL = 2000
+const SILENT = 10000
+const OFF = { running: false }
 
 let live = null
+let asked = null
 let timer = null
 const listeners = new Set()
 
-// Tải trạng thái mạng đang chạy và báo cho các trang đang xem
-async function tick() {
-  try {
-    live = await getLive()
-  } catch {
-    live = live ?? { running: false }
-  }
+// Đổi trạng thái đang giữ và báo cho các trang đang xem
+function publish(next) {
+  live = next
   listeners.forEach((l) => l())
+}
+
+// Tải trạng thái mạng đang chạy; máy chủ im quá 10 giây thì coi như mạng chưa chạy, không giữ số liệu cũ
+async function tick() {
+  asked = asked ?? Date.now()
+  if (live?.running && Date.now() - asked > SILENT) publish(OFF)
+  try {
+    const got = await getLive()
+    asked = null
+    publish(got)
+  } catch {
+    if (!live) publish(OFF)
+  }
 }
 
 // Đăng ký nghe trạng thái mạng, tự làm mới định kỳ
@@ -29,6 +41,7 @@ function subscribe(listener) {
     if (listeners.size === 0) {
       clearInterval(timer)
       timer = null
+      asked = null
     }
   }
 }
